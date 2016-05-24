@@ -145,7 +145,7 @@ These have yet to be converted to the skeleton format because need testing to se
 
  -memory usage typical for VGG16, around 3.8G on CPU for default images at 512px. 
 
- -Basic results to compare with other models ![](https://imgur.com/a/2b2sJ)
+ -Basic results to compare with other models [here.](https://imgur.com/a/2b2sJ)
 
 Basic Command:
 
