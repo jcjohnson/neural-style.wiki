@@ -145,6 +145,12 @@ These have yet to be converted to the skeleton format because need testing to se
 
  -memory usage typical for VGG16, around 3.8G on CPU for default images at 512px. 
 
+ -Basic results to compare with other models ![](https://imgur.com/a/2b2sJ)
+
+Basic Command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] model_file models/snapshot_iter_765280.caffemodel -proto_file models/deploy_10.prototxt 
+
 * VGG deeplab
 
   -there are many VGG16 models trained differently at http://ccvl.stat.ucla.edu/ccvl
