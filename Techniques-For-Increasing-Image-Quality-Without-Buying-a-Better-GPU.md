@@ -9,7 +9,7 @@ Site (Has upload size limit): http://waifu2x.udp.jp/
 
 Windows (Use Chrome's translate feature): http://inatsuka.com/extra/koroshell/
 
-Waifu2x was designed to increase the quality of anime images and to re-size images. 
+Waifu2x was designed to increase the quality of anime images and to re-size images. Thus depending on the style the re-sizing and/or noise reducing will work to varying degrees.
 
 ---
 Using NIN to increase Places205-VGG image size and quality:
