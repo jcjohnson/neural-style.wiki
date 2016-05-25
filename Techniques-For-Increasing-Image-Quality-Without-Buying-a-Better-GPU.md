@@ -33,7 +33,9 @@ Brad Pitt: https://imgur.com/a/Ws8x5
 
 Escher Sphere: https://imgur.com/a/KS1mk
 
-Notes: This has only been tested with Starry Night and the example images. I used an Amazon g2.2xlarge spot instance which had 4GB of GPU memory.
+Notes: 
+
+This has only been tested with Starry Night and the example images. I used an Amazon g2.2xlarge spot instance which had 4GB of GPU memory.
 
 I used the following command to generate the original images: 
 
