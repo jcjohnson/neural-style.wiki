@@ -33,6 +33,8 @@ Brad Pitt: https://imgur.com/a/Ws8x5
 
 Escher Sphere: https://imgur.com/a/KS1mk
 
+Stanford: https://imgur.com/a/M5jlz
+
 Notes: 
 
 This has only been tested with Starry Night and the example images. I used an Amazon g2.2xlarge spot instance which had 4GB of GPU memory.
