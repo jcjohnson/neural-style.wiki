@@ -173,6 +173,12 @@ Basic Command:
 
   - These layers were specified: `relu1,relu2,relu3_1,relu3_2,relu4_1,relu4_2,relu5_1,relu5_2`
 
+* Illustration2vec (i2v)
+
+- Trained with anime images
+
+  -model_file models/illust2vec_ver200.caffemodel -proto_file models/illust2vec.prototxt
+
 ---
 
 This is it for now, more testing and time is needed to test all the other available models, you can find more models and information about them below, feel free to test them for yourself and add them to this wiki using the provided skeleton.
