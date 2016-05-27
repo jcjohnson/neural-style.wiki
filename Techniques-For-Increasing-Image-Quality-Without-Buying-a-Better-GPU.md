@@ -17,7 +17,7 @@ IrfanView
 
 "IrfanView has the best sharpening algorithm I've seen. After you resize your image with waifu, open it in irfanview and hit SHIFT+S to sharpen". - [Neural-Style User on Reddit](https://www.reddit.com/r/deepdream/comments/4ky9zp/scarlett_johansson_x4/d3jf00i).
 
-Works for Windowshttp://www.irfanview.com/
+Works for Windows: http://www.irfanview.com/
 ---
 Using NIN to increase Places205-VGG image size and quality:
 
