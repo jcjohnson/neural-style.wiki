@@ -177,7 +177,15 @@ Basic Command:
 
 -Trained with anime images
 
+https://github.com/rezoo/illustration2vec
+
   -model_file models/illust2vec_ver200.caffemodel -proto_file models/illust2vec.prototxt
+
+Downloads:
+ 
+http://illustration2vec.net/models/illust2vec.prototxt
+
+http://illustration2vec.net/models/illust2vec_ver200.caffemodel
 
 ---
 
