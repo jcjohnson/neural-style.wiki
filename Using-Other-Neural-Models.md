@@ -175,7 +175,7 @@ Basic Command:
 
 * Illustration2vec (i2v)
 
-- Trained with anime images
+-Trained with anime images
 
   -model_file models/illust2vec_ver200.caffemodel -proto_file models/illust2vec.prototxt
 
