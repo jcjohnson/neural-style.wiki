@@ -173,19 +173,6 @@ Basic Command:
 
   - These layers were specified: `relu1,relu2,relu3_1,relu3_2,relu4_1,relu4_2,relu5_1,relu5_2`
 
-* Illustration2vec (i2v)
-
--Trained with anime images
-
-https://github.com/rezoo/illustration2vec
-
-  -model_file models/illust2vec_ver200.caffemodel -proto_file models/illust2vec.prototxt
-
-Downloads:
- 
-http://illustration2vec.net/models/illust2vec.prototxt
-
-http://illustration2vec.net/models/illust2vec_ver200.caffemodel
 
 ---
 
