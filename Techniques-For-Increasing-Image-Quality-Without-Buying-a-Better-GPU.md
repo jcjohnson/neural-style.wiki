@@ -46,7 +46,7 @@ Stanford: https://imgur.com/a/M5jlz
 
 Notes: 
 
-This has only been tested with Starry Night and the example images. I used an Amazon g2.2xlarge spot instance which had 4GB of GPU memory.
+This has only been tested with Starry Night and the example images. I used an Amazon g2.2xlarge spot instance which had 4GB of GPU memory. This should work though with any combination of models and settings.
 
 I used the following command to generate the original images: 
 
