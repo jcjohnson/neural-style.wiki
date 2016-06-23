@@ -122,7 +122,7 @@ Source: [Google Drive](https://drive.google.com/folderview?id=0B0IedYUunOQINEFtU
 ---
 **Illustration2vec** model by the **Illustration2Vec team:**
 
-Best used with anime content and/or style images. Outputs can be scaled past 8k resolution using Waifu2x.
+Best used with anime content and/or style images. Outputs can be scaled past 8k resolution using Waifu2x. [Example](https://i.imgur.com/i1Ry8Sy.png)
 
 Model file: illust2vec_ver200.caffemodel
 
