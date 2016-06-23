@@ -118,6 +118,28 @@ Basic command:
 
 Source: [Google Drive](https://drive.google.com/folderview?id=0B0IedYUunOQINEFtUi1QNWVhVVU&usp=drive_web)
 
+
+---
+**Illustration2vec** model by the **Illustration2Vec team:**
+
+Model file: illust2vec_ver200.caffemodel
+
+Proto file: illust2vec.prototxt
+
+Basic Command:
+
+    th neural_style.lua -style_image style.jpg -content_image content.jpg -output_image out.png -model_file models/illust2vec_ver200.caffemodel -proto_file models/illust2vec.prototxt 
+
+Source:
+
+http://illustration2vec.net/models/illust2vec.prototxt
+
+http://illustration2vec.net/models/illust2vec_ver200.caffemodel
+
+Model Files are from this github page:
+
+https://github.com/rezoo/illustration2vec
+
 ---
 **List of working caffemodels**
 
