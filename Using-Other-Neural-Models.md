@@ -153,6 +153,8 @@ These have yet to be converted to the skeleton format because need testing to se
 
   -htoyryla: For me, VGG16 ILSVRC works very much similar to VGG19 ILSVRC. On the other hand, the memory footprint is not significantly smaller either. Note also that there are several different trained VGG16 models (see below). 
 
+  -ProGamerGov: VGG16 ILSVRC seems to work better for finer details like faces, for some content and style images.
+
 * VGG Face for face recognition
 
   -This one is trained to recognize faces, though it has not produced great results (via: Hannu)
