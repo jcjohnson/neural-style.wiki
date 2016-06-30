@@ -6,6 +6,8 @@
 
 - Seems to work well for using real images as styles.
 
+- Work similar to Neural-Style in how you input your commands. Requires a style image and content image, just like Neural-Style. 
+
 
 ---
 
