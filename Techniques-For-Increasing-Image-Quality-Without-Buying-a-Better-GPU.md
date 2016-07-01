@@ -21,7 +21,23 @@ Works for Windows: http://www.irfanview.com/
 
 ---
 
-Using NIN to increase Places205-VGG image size and quality:
+NIN Upres
+
+- content_image: VGG generated image
+
+- style_image: original style (used to generate VGG version)
+
+- keep the tv_weight as low as possible (I've used 0.00001)
+
+- This technique works best for traditional-art styles (like van gogh's starry night) where you can see some grunge/noise. For smooth styles (anime/sharp-edged) you're better off using waifu2x.
+
+[Source](https://www.reddit.com/r/deepdream/comments/4qk1qi/upresing_experiments_with_vgg_19_and_nin/d4tqppd)
+
+
+
+---
+
+Example of using NIN to increase Places205-VGG image size and quality:
 
 1. First, create an image with neural-style using the Places205-VGG model. 
 
