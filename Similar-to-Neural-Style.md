@@ -53,3 +53,4 @@
 
 ---
 
+[Neural-Art Mini: Using SqueezeNet](https://github.com/pavelgonchar/neural-art-mini)
