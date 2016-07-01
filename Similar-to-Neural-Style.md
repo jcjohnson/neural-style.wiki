@@ -25,4 +25,10 @@
 
 ---
 
+[fzliu's Style-Transfer](https://github.com/fzliu/style-transfer)
+
+- Neural net operations are handled by Caffe, while loss minimization and other miscellaneous matrix operations are performed using numpy and scipy. L-BFGS is used for minimization.
+
+- Can use GoogLeNet models? 
+
 
