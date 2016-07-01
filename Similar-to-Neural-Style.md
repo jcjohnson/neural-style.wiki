@@ -1,5 +1,8 @@
 ---
 
+**Easier to Setup and Use:**
+---
+
 [CNNMRF](https://github.com/chuanli11/CNNMRF)
 
 - code for paper "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis".
@@ -22,6 +25,10 @@
 
 - Used to create those trippy dream like images 
 
+
+---
+
+**Harder to Setup and Use:**
 
 ---
 
