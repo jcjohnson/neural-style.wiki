@@ -71,3 +71,20 @@ I used the following command to generate the original images:
 Download the Places205-VGG model here: http://places.csail.mit.edu/model/places205vgg.tar.gz
 
 ---
+
+Adobe InDesign Tiling
+
+Step 1. Dream a neural-style result image
+Step 2. In Adobe InDesign setup an [overlapping grid](https://i.imgur.com/bIoz1XU.jpg) and then paste the result image into each box.
+Step 3. Set the [document size to match your grid box](https://i.imgur.com/bIoz1XU.jpg) size and make multiple pages for each box
+Step 4. Output each of the pages as their own jpeg image using the export function.
+Step 5. Dream each of the 12 images using the original style image. Best to setup a loop so you don't have to wait around running each one.
+Step 6. Use the grid from step 2 and create a new document the exact size of the whole grid. Drag each of your new result images into each step of the grid and fit photo size to box.
+ Step 7. Use [Gradient and Basic feather effects](https://i.imgur.com/rBrLTdP.jpg) to blend the tile edges together
+Step 8. Output final result image. Note - Since my Indesign document was setup at the [size of the original result](https://i.imgur.com/2IRmnls.jpg) the final image resolution doesn't match the available resolution since each box now contains a higher resolution than the original 72dpi. To compensate I just [up the resolution within the output settings](https://i.imgur.com/cfEMSMH.jpg) and you gain detail in the final output.
+
+[Source](https://www.reddit.com/r/imagemagick/comments/4r8h0x/how_to_crop_an_image_into_overlapping_tiles/)
+
+Hopefully a tiling method that does not require InDesign is found/created soon.
+
+---
