@@ -95,4 +95,14 @@ Adobe InDesign Tiling
 
 Hopefully a tiling method that does not require InDesign is found/created soon.
 
+Naming Conventions: 
+
+Model Name + Tiled + Optional Different Model Used for Upres + Upres 
+
+Examples: 
+
+VGG19 Tiled Upres
+
+VGG19 Tiled NIN Upres
+
 ---
