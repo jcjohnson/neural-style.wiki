@@ -99,12 +99,14 @@ Hopefully a tiling method that does not require InDesign is found/created soon.
 
 Upres and Tiling Naming Conventions: 
 
-Model Name + Tiled + Optional Different Model Used for Upres + Upres 
+Model Name + Optional Tile Amount + Tiled + Optional Different Model Used for Upres + Upres 
 
 Examples: 
 
-> VGG19 Tiled Upres   - VGG19 was used for the orignal output and the Upres of each individual piece
+`VGG19 Tiled Upres`   - VGG19 was used for the orignal output and the Upres of each individual piece.
 
-> VGG19 Tiled NIN Upres - VGG19 was used for the orignal output and the NIN model was used for the Upres of each individual piece
+`VGG19 Tiled NIN Upres` - VGG19 was used for the orignal output and the NIN model was used for the Upres of each individual piece.
+
+`VGG19 4x3 Tiled Upres` - VGG19 was used for the orignal output and the Upres of each individual piece. There were 4 tiles by 3 tiles used to create the final output.
 
 ---
