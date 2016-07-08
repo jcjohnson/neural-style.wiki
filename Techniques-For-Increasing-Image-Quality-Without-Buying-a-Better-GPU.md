@@ -103,8 +103,8 @@ Model Name + Tiled + Optional Different Model Used for Upres + Upres
 
 Examples: 
 
-VGG19 Tiled Upres   - VGG19 was used for the orignal output and the Upres of each individual piece
+> VGG19 Tiled Upres   - VGG19 was used for the orignal output and the Upres of each individual piece
 
-VGG19 Tiled NIN Upres - VGG19 was used for the orignal output and the NIN model was used for the Upres of each individual piece
+> VGG19 Tiled NIN Upres - VGG19 was used for the orignal output and the NIN model was used for the Upres of each individual piece
 
 ---
