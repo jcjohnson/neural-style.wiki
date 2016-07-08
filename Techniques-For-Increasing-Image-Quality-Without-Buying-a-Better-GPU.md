@@ -103,10 +103,10 @@ Model Name + Optional Tile Amount + Tiled + Optional Different Model Used for Up
 
 Examples: 
 
-`VGG19 Tiled Upres`   - VGG19 was used for the orignal output and the Upres of each individual piece.
+`VGG19 Tiled Upres`   - The default VGG19 model was used for the original output and the Upres of each individual piece.
 
-`VGG19 Tiled NIN Upres` - VGG19 was used for the orignal output and the NIN model was used for the Upres of each individual piece.
+`VGG19 Tiled NIN Upres` - The default VGG19 model was used for the original output and the NIN model was used for the Upres of each individual piece.
 
-`VGG19 4x3 Tiled Upres` - VGG19 was used for the orignal output and the Upres of each individual piece. There were 4 tiles by 3 tiles used to create the final output.
+`VGG19 4x3 Tiled Upres` - The default VGG19 model was used for the original output and the Upres of each individual piece. There were 4 tiles by 3 tiles used to create the final output.
 
 ---
