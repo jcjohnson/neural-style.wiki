@@ -91,7 +91,7 @@ Adobe InDesign Tiling
 8. Output final result image. Note - Since my Indesign document was setup at the [size of the original result](https://i.imgur.com/2IRmnls.jpg) the final image resolution doesn't match the available resolution since each box now contains a higher resolution than the original 72dpi. To compensate I just [up the resolution within the output settings](https://i.imgur.com/cfEMSMH.jpg) and you gain detail in the final output.
 
 [Source](https://www.reddit.com/r/imagemagick/comments/4r8h0x/how_to_crop_an_image_into_overlapping_tiles/)<br>
-[Screencap with notes](https://www.youtube.com/watch?v=wojWFfBy9Fc&feature=youtu.be)
+[Screencap/Video Tutorial with notes](https://www.youtube.com/watch?v=wojWFfBy9Fc&feature=youtu.be)
 
 Hopefully a tiling method that does not require InDesign is found/created soon.
 
