@@ -109,4 +109,7 @@ Examples:
 
 `VGG19 4x3 Tiled Upres` - The default VGG19 model was used for the original output and the Upres of each individual piece. There were 4 tiles by 3 tiles used to create the final output.
 
+`VGG19 4x3 Tiled 1500-150 Upres` - The default VGG19 model was used for the original output and the Upres of each individual piece. There were 4 tiles by 3 tiles used to create the final output. The original output was at iteration 1500 while the Upres output used for each tile was at iteration 150.
+
+
 ---
