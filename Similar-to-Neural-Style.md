@@ -25,6 +25,19 @@
 
 ---
 
+[Deep_dream](https://github.com/crowsonkb/deep_dream)
+
+- crowsonkb's implementation of Google's Deepdream
+
+- Capable of creating high resolution images in just a matter of minutes due to tiling. 
+
+- Tiling allows for even GPU's and CPUs with few resources, to create high res images.
+
+---
+
+
+---
+
 [Image Analogies](https://github.com/awentzonline/image-analogies)
 
 - This is basically an implementation of this ["Image Analogies" paper](http://www.mrl.nyu.edu/projects/image-analogies/index.html), In our case, we use feature maps from VGG16. The patch matching and blending is inspired by the method described in ["Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis"](https://arxiv.org/abs/1601.04589). Effects similar to that paper can be achieved by turning off the analogy loss (or leave it on!) --analogy-w=0 and turning on the B/B' content weighting via the --b-content-w parameter. Also, instead of using brute-force patch matching we use the [PatchMatch](http://gfx.cs.princeton.edu/gfx/pubs/Barnes_2009_PAR/index.php) algorithm to approximate the best patch matches. Brute-force matching can be re-enabled by setting --model=brute
