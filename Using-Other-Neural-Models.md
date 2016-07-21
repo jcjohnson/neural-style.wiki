@@ -185,7 +185,7 @@ Source: [Github](https://gist.github.com/jimmie33/509111f8a00a9ece2c3d5dde6a7501
 
 
 
-**PASCAL VOC FCN-32s** by **University of California, Berkeley*
+**PASCAL VOC FCN-32s** by **University of California, Berkeley**
 
 Uses more resources than VGG-19, but can produce better results depending on your style and/or content image.
 
