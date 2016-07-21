@@ -145,7 +145,7 @@ https://github.com/rezoo/illustration2vec
 
 ---
 
-**VGG-16** by **VGG team**
+*VGG-ILSVRC-16** by **VGG team**
 
 Similar to VGG-19 but seems to work better with finer details like faces on some content images. Similar resource usage to VGG-19. Released in 2014?
 
@@ -166,7 +166,7 @@ Source: [Github](https://gist.github.com/ksimonyan/211839e770f7b538e2d8#file-rea
 
 **CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
 
-Similar to VGG-16, hard to tell which is better. Same resource usage as VGG-16. Released in 2016.
+Similar to VGG-ILSVRC-16, hard to tell which is better (May be better than VGG-ILSVRC-16 but more testing is needed to confirm). Same resource usage as VGG-16. Released in 2016.
 
 Model file: VGG16_SOD_finetune.caffemodel 
 
