@@ -146,7 +146,7 @@ https://github.com/rezoo/illustration2vec
 
 **VGG-16** by **VGG team**
 
-Similar to VGG-19 but seems to work better with finer details like faces on some content images.
+Similar to VGG-19 but seems to work better with finer details like faces on some content images. Similar resource usage to VGG-19.
 
 Model file: VGG_ILSVRC_16_layers.caffemodel 
 
