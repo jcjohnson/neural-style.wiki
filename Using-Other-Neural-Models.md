@@ -145,7 +145,7 @@ https://github.com/rezoo/illustration2vec
 
 ---
 
-*VGG-ILSVRC-16** by **VGG team**
+**VGG-ILSVRC-16** by **VGG team**
 
 Similar to VGG-19 but seems to work better with finer details like faces on some content images. Similar resource usage to VGG-19. Released in 2014?
 
