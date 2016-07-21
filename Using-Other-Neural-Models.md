@@ -120,6 +120,7 @@ Source: [Google Drive](https://drive.google.com/folderview?id=0B0IedYUunOQINEFtU
 
 
 ---
+
 **Illustration2vec** model by the **Illustration2Vec team:**
 
 Best used with anime content and/or style images. Outputs can be scaled past 8k resolution using Waifu2x. 8k resolution [example.](https://i.imgur.com/i1Ry8Sy.jpg) Be warned that it can sometimes be difficult to avoid the [burn marks](https://imgur.com/a/e6AHD) that the model sometimes creates.
@@ -146,7 +147,7 @@ https://github.com/rezoo/illustration2vec
 
 **VGG-16** by **VGG team**
 
-Similar to VGG-19 but seems to work better with finer details like faces on some content images. Similar resource usage to VGG-19.
+Similar to VGG-19 but seems to work better with finer details like faces on some content images. Similar resource usage to VGG-19. Released in 2014?
 
 Model file: VGG_ILSVRC_16_layers.caffemodel 
 
@@ -165,7 +166,7 @@ Source: [Github](https://gist.github.com/ksimonyan/211839e770f7b538e2d8#file-rea
 
 **CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
 
-Similar to VGG-16, hard to tell which is better. Same resource usage as VGG-16.
+Similar to VGG-16, hard to tell which is better. Same resource usage as VGG-16. Released in 2016.
 
 Model file: VGG16_SOD_finetune.caffemodel 
 
