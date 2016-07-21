@@ -143,6 +143,46 @@ Model Files are from this github page:
 https://github.com/rezoo/illustration2vec
 
 ---
+
+**VGG-16** by **VGG team**
+
+Similar to VGG-19 but seems to work better with finer details like faces on some content images.
+
+Model file: VGG_ILSVRC_16_layers.caffemodel 
+
+Proto file: VGG_ILSVRC_16_layers_deploy.prototxt
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG_ILSVRC_16_layers.caffemodel -proto_file models/VGG_ILSVRC_16_layers_deploy.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: [Github](https://gist.github.com/ksimonyan/211839e770f7b538e2d8#file-readme-md)
+
+---
+
+**CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
+
+Similar to VGG-16, hard to tell which is better. Same resource usage as VGG-16.
+
+Model file: VGG16_SOD_finetune.caffemodel 
+
+Proto file: deploy.prototxt 
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG16_SOD_finetune.caffemodel -proto_file models/deploy.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: [Github](https://gist.github.com/jimmie33/509111f8a00a9ece2c3d5dde6a750129#file-readme-md)
+
+---
+
+
 **List of working caffemodels**
 
 These have yet to be converted to the skeleton format because need testing to see what results they can achieve and how much resources they use
