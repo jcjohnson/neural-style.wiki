@@ -203,6 +203,27 @@ Source: [Github](https://github.com/metalbubble/places365)
 ---
 
 
+**VGG16 Hybrid1365** by **MIT**
+
+Made for the Places365-Challenge which includes the Places2 Challenge 2016, the ILSVRC and the COCO joint workshop at ECCV 2016. Places365 is the successor to the Places205 model. 
+
+Model file: vgg16_hybrid1365.caffemodel 
+
+Proto file: deploy_vgg16_hybrid1365.prototxt
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg16_hybrid1365.caffemodel -proto_file models/deploy_vgg16_hybrid1365.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: [Github](https://github.com/metalbubble/places365)
+
+Prototxt File is missing from the Github page but can be found here: http://places2.csail.mit.edu/models_places365/deploy_vgg16_hybrid1365.prototxt
+
+---
+
 
 **PASCAL VOC FCN-32s** by **University of California, Berkeley**
 
