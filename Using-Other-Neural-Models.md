@@ -197,8 +197,7 @@ Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
 Basic command:
 
-    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] 
--model_file models/fcn32s-heavy-pascal.caffemodel -proto_file models/train.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/fcn32s-heavy-pascal.caffemodel -proto_file models/train.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
 
 Source: [Github](https://github.com/shelhamer/fcn.berkeleyvision.org/tree/master/voc-fcn32s)
