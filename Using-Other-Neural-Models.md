@@ -259,7 +259,7 @@ Basic command:
     th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/model.caffemodel -proto_file models/deploy_x30.prototxt -content_layers relu1_1,relu1_2,relu2_2 -style_layers relu1_1,relu1_2,relu2_2
 
 
-Source: [Github](http://ccvl.stat.ucla.edu/ccvl/DeepLab/)
+Source: [Downloads](http://ccvl.stat.ucla.edu/ccvl/DeepLab/)
 
 ---
 
