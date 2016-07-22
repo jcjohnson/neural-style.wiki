@@ -244,7 +244,24 @@ Source: [Github](https://github.com/shelhamer/fcn.berkeleyvision.org/tree/master
 
 ---
 
+**DeepLab Pre-Trained Model** by **DeepLab**
 
+I was not able to test higher layers due to them requiring more resources than I had. The first 3 layers produce very nice results.
+
+Model file: model.caffemodel 
+
+Proto file: deploy_x30.prototxt 
+
+Layers used: relu5_3,relu7,relu5_2,relu5_1,relu4_1,relu3_3,relu3_1,relu2_2,relu1_2,relu1_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/model.caffemodel -proto_file models/deploy_x30.prototxt -content_layers relu1_1,relu1_2,relu2_2 -style_layers relu1_1,relu1_2,relu2_2
+
+
+Source: [Github](http://ccvl.stat.ucla.edu/ccvl/DeepLab/)
+
+---
 
 **List of working caffemodels**
 
