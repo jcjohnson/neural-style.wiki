@@ -246,7 +246,7 @@ Source: [Github](https://github.com/shelhamer/fcn.berkeleyvision.org/tree/master
 
 **DeepLab Pre-Trained Model** by **DeepLab**
 
-I was not able to test higher layers due to them requiring more resources than I had. The first 3 layers produce very nice results.
+I was not able to test higher layers due to them requiring more resources than I had. The first 3 layers produce very nice results. Seems to preform better with art style images as opposed to real world picture style images.
 
 Model file: model.caffemodel 
 
