@@ -269,6 +269,19 @@ Download all of the models listed from NIN to DeepLab V1 by pasting this into th
 
 https://gist.github.com/ProGamerGov/ccf80be4b63f62dd6cf60db0b5c7ddbf
 
+Note that the following caffemodel and prototxt files had their names changed: 
+
+VGG16 SOD Finetune:
+`deploy.prototxt` to `VGG16_SOD_finetune_deploy.prototxt`
+
+PASCAL VOC FCN-32s:
+`train.prototxt` to `fcn32s-heavy-pascal_train.prototxt`
+
+DeepLab V1:
+`model.caffemodel` to `DeepLab_V1.caffemodel`
+`train.prototxt` to `DeepLab_V1_train.prototxt`
+`train_trainval_aug.prototxt` to `DeepLab_V1_train_trainval_aug.prototxt`
+
 ---
 
 **List of working caffemodels**
