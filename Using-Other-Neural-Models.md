@@ -267,6 +267,8 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 Download all of the models listed from NIN to DeepLab V1 by pasting this into the terminal: 
 
+https://gist.github.com/ProGamerGov/ccf80be4b63f62dd6cf60db0b5c7ddbf
+
 ---
 
 **List of working caffemodels**
