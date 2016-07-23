@@ -265,6 +265,10 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 ---
 
+Download all of the models listed from NIN to DeepLab V1 by pasting this into the terminal: 
+
+---
+
 **List of working caffemodels**
 
 These have yet to be converted to the skeleton format because need testing to see what results they can achieve and how much resources they use
