@@ -261,7 +261,7 @@ Basic command:
 
 Source: [Downloads](http://ccvl.stat.ucla.edu/ccvl/DeepLab/)
 
-Download Version 2 of this model [here](http://liangchiehchen.com/projects/released/deeplab_aspp_vgg16/prototxt_and_model.zip).
+Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepLabv2_vgg.html). Direct download link [here](http://liangchiehchen.com/projects/released/deeplab_aspp_vgg16/prototxt_and_model.zip).
 
 ---
 
