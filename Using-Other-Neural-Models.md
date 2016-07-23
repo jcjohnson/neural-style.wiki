@@ -321,6 +321,14 @@ Basic Command:
 
   - These layers were specified: `relu1,relu2,relu3_1,relu3_2,relu4_1,relu4_2,relu5_1,relu5_2`
 
+* VGG Pose-Aware Models
+
+
+[Pose-Aware Models](https://gist.github.com/iacopomasi/0c52aaa4ef778ad81b7b6f4ab860a237)
+
+- There are 5 models and it was just released in July of 2016.
+
+- Typical VGG-16 resource usage on the PAM 2D in-plane frontal model. The PAM 2D in-plane frontal model seems to produce solid results, though I am not sure about the others. Results seemed better when using an image with the human head being sideways, as opposed to facing forward. More testing is needed to understand how well it works.
 
 ---
 
