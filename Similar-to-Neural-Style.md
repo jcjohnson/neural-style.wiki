@@ -4,7 +4,7 @@
 
 - This is the torch implementation for the paper "Artistic style transfer for videos", based on neural-style code by Justin Johnson https://github.com/jcjohnson/neural-style .
 
-- It's basically Neural-Style but with support for creating video instead of just single images.
+- It's the same as Neural-Style but with support for creating video instead of just single images.
 
 ---
 
