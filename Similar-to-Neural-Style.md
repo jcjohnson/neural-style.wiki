@@ -1,5 +1,13 @@
 ---
 
+[Artistic-Videos](https://github.com/manuelruder/artistic-videos)
+
+- This is the torch implementation for the paper "Artistic style transfer for videos", based on neural-style code by Justin Johnson https://github.com/jcjohnson/neural-style .
+
+- It's basically Neural-Style but with support for creating video instead of just single images.
+
+---
+
 [CNNMRF](https://github.com/chuanli11/CNNMRF)
 
 - code for paper "Combining Markov Random Fields and Convolutional Neural Networks for Image Synthesis".
