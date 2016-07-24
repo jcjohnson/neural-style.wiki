@@ -332,6 +332,9 @@ Basic Command:
   -Tested the [FOV model](http://ccvl.stat.ucla.edu/ccvl/DeepLab-LargeFOV/). Can create square images up to 680px with the opencl backend and 8GB VRAM, CUDA performance should be better. adam has almost no effect on VRAM usage. (via:sdz)
 
   -FOV has [great results](http://imgur.com/a/saJLS) with "long" images even with adam, other types of images have slightly worse results than a normal VGG-16 model. Note that long images can be used with a higher `-image_size` (via: sdz)
+   
+  -FOV has better resource usage than VGG-16 models when using "long" images. (via: ProGamerGov)
+
 
 * VGG codalab
 
