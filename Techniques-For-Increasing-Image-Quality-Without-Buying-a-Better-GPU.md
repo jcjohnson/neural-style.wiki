@@ -93,11 +93,14 @@ Adobe InDesign Tiling
 [Source](https://www.reddit.com/r/imagemagick/comments/4r8h0x/how_to_crop_an_image_into_overlapping_tiles/)<br>
 [Screencap/Video Tutorial with notes](https://www.youtube.com/watch?v=wojWFfBy9Fc&feature=youtu.be)
 
+
+- Normally when processing the tiles through neural-style, I save the iterations at 50, 150, 250, and 500. I have found that depending on the style and settings used, the tile will diverge from the original output's style at different rates. (ProGamerGov)
+
 Hopefully a tiling method that does not require InDesign is found/created soon.
 
+---
 
-
-Upres and Tiling Naming Conventions: 
+**Upres and Tiling Naming Conventions:**
 
 Model Name + Optional Tile Amount + Tiled + Optional Different Model Used for Upres + Upres 
 
