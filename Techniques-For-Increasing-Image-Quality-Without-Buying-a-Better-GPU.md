@@ -94,7 +94,7 @@ Adobe InDesign Tiling
 [Screencap/Video Tutorial with notes](https://www.youtube.com/watch?v=wojWFfBy9Fc&feature=youtu.be)
 
 
-- Normally when processing the tiles through neural-style, I save the iterations at 50, 150, 250, and 500. I have found that depending on the style and settings used, the tile will diverge from the original output's style at different rates. (ProGamerGov)
+- Normally when processing the tiles through neural-style, I save the iterations at 50, 150, 250, and 500. I have found that depending on the style and settings used, the tile will diverge from the original output's style at different rates. The content image's content also affects the potential for divergence and thus some content image and style combinations may require tweaking of the settings to produce satisfactory results.(ProGamerGov)
 
 Hopefully a tiling method that does not require InDesign is found/created soon.
 
