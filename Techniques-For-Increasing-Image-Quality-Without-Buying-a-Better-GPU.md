@@ -1,6 +1,8 @@
 
 ---
 
+Waifu2x
+
 Single-Image Super-Resolution for Anime-Style Art using Deep Convolutional Neural Networks. And it supports photo.
 
 Linux: https://github.com/nagadomi/waifu2x
