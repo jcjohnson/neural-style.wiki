@@ -16,6 +16,12 @@
 
 - Work similar to Neural-Style in how you input your commands. Requires a style image and content image, just like Neural-Style. 
 
+---
+
+[Neural_Artistic_Style](https://github.com/andersbll/neural_artistic_style)
+
+- A different implementation of [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576). A method to transfer the style of one image to the subject of another image.
+
 
 ---
 
