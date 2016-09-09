@@ -49,6 +49,18 @@
 
 ---
 
+crowsonkb's [Style_Transfer](https://github.com/crowsonkb/style_transfer)
+
+- [Reddit announcement post](https://www.reddit.com/r/deepdream/comments/51pw0r/multigpu_nongpumemorylimited_neural_style_code/).
+
+- The image is divided into tiles which are processed one at a time (with one GPU). Since the tiles can be sized so as to fit into GPU memory, this allows arbitrary size images to be processed—including print size. (ex: --size 2048 --tile-size 512)
+
+- Images can be processed at multiple scales for speed. For instance, --size 512 1024 2048 -i 100 will run 100 iterations (the default is 200) at 512x512, then 100 at 1024x1024, then 100 more at 2048x2048.
+
+- Multi-GPU support (ex: --devices 0 1 2 3). Four GPUs, for instance, can process four tiles at a time.
+
+---
+
 
 [Image Analogies](https://github.com/awentzonline/image-analogies)
 
