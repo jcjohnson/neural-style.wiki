@@ -79,6 +79,11 @@ crowsonkb's [Style_Transfer](https://github.com/crowsonkb/style_transfer)
 
 - TensorFlow seems to be slower than a lot of the other deep learning frameworks out there. I'm sure this implementation could be improved, but it would probably take improvements in TensorFlow itself as well to get it to operate at the same speed as other implementations. As of now, it seems to be around 3x slower than implementations using Torch.
 
+---
+
+[Sirajology's AI_Artist](https://github.com/llSourcell/AI_Artist)
+
+* A project that trains a convolutional neural network over a dataset to repaint an novel image in the style of a given painting. This is the implementation of Neural Style Transfer from the paper [A Neural Algorithm of Artistic Style](http://arxiv.org/abs/1508.06576) in Keras 1.0.2. This is also the code for 'Build an AI Artist' on [Youtube](https://youtu.be/9Mxw_ilpvwAhttps://youtu.be/9Mxw_ilpvwA).
 
 ---
 
