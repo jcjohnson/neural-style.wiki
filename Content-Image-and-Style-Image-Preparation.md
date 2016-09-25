@@ -1,0 +1,39 @@
+---
+
+By modifying the style image or content image, you can change the output image produced by Neural-Style. 
+
+**Content Image:** 
+
+- Waifu2x can be used to increase the quality of your style image, resulting in a better output image.
+
+- Manipulating the image colors.
+
+- Darkening or brightening the image.
+
+- Decreasing the image resolution can change the output. 
+
+**Style Image:**
+
+- Waifu2x can be used to increase the quality of your style image, resulting in a better output image. 
+
+- Manipulating the image colors.
+
+- Darkening or brightening the image.
+
+- The quality/resolution should be kept as high as possible so that the output image is not blurry. 
+
+---
+
+**Content Image And Style Image Resolution:**
+
+---
+
+![](https://i.imgur.com/aZi9a67.jpg)
+
+As you can see in the above comparison, changing the resolution of the content image creates interesting results. The neural net is able to predict what the image would look like if it were a higher resolution. As the resolution of the content image is lowered, it becomes more difficult for the neural net to predict what the content image would look like if it were a higher quality. Keep in mind that the model used in the above example image, was trained on 224x224 images.  
+
+---
+
+![](https://i.imgur.com/12zmkHN.jpg)
+
+As you can see in the above comparison, changing the resolution of the style image degrades the output quality. 
