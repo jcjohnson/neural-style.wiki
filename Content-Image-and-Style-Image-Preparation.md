@@ -57,7 +57,16 @@ Making your output image look better with [GIMP](https://www.gimp.org/):
 ![](https://i.imgur.com/PIQzzQ6.png)
 
 
-Though when you add in other styles into your original output image, make sure you run the same Neural-Style settings, but with all the style images that were used in the original Neural-Style outputs, for U-Pres
+Though when you add in other styles into your original output image, make sure you run the same Neural-Style settings, but with all the style images that were used in the original Neural-Style outputs, for U-Pres.
+
+
+![](https://i.imgur.com/P8Gnwyi.png)
+
+![](https://i.imgur.com/j7Tm0mi.png)
+
+![](https://i.imgur.com/ddHaNpq.png)
+
+
 
 
 
