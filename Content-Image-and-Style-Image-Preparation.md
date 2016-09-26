@@ -46,6 +46,8 @@ As you can see in the above comparison, changing the resolution of the style ima
 
 Making your output image look better with [GIMP](https://www.gimp.org/):
 
+GIMP is a [foss](https://en.wikipedia.org/wiki/Free_and_open-source_software) alternative to software like Photoshop. This means that GIMP is %100 open source and [free as in beer](https://en.wiktionary.org/wiki/free_as_in_beer).
+
 * [White Balance](https://docs.gimp.org/en/gimp-layer-white-balance.html) 
 
 * [Color Enhance](https://docs.gimp.org/en/plug-in-color-enhance.html).
