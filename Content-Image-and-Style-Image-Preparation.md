@@ -41,6 +41,8 @@ As you can see in the above comparison, changing the resolution of the style ima
 
 ---
 
+---
+
 **Output Image Processing:**
 
 ---
