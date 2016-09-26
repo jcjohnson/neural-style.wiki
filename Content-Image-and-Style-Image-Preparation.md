@@ -61,7 +61,7 @@ GIMP is a [foss](https://en.wikipedia.org/wiki/Free_and_open-source_software) al
 
 * This was a test of an experimental idea using the exact same method as the tiling method in Adobe InDesign described on this page: https://github.com/jcjohnson/neural-style/wiki/Techniques-For-Increasing-Image-Quality-Without-Buying-a-Better-GPU
 
-* Instead of creating tiles, I made rectangles across specific parts if the image. I then placed multiple content images that had been run in Neural-Style with different style, in their own layer. I then copied them individually into specific rectangles and used the basic feather (2p1) and choke 8% to blend them into the image. The image_size value stayed the same for every style image used with the content image.
+* Instead of creating tiles, I made rectangles across specific parts of the image. I then placed multiple content images that had been run in Neural-Style with a different style, in their own separate InDesign layer. I then copied them individually into previously made rectangles and used the basic feather (2p1) and choke 8% to blend them into the image. The image_size value stayed the same for every style image used with the content image. After blending in the rectangles that contain styles from different Neural-Style outputs, you can choose to run the image through Neural-Style with the same parameters again in order to farther "blend" the added parts with the main image, but in order to do so, I suggest adding each style used to the `-style_image` parameter.  
 
 * Some of the added parts from other style images used on the content image, blend in extremely well while others really stand stand out. I think this concept could be used to subtly enhance various images.
 
