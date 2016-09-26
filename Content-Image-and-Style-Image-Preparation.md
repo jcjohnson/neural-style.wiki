@@ -38,9 +38,6 @@ As you can see in the above comparison, changing the resolution of the content i
 
 As you can see in the above comparison, changing the resolution of the style image degrades the output quality. 
 
-
----
-
 ---
 
 **Output Image Processing:**
