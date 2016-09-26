@@ -52,3 +52,14 @@ Making your output image look better with [GIMP](https://www.gimp.org/):
 * [Color Enhance](https://docs.gimp.org/en/plug-in-color-enhance.html).
 
 ---
+
+
+![](https://i.imgur.com/PIQzzQ6.png)
+
+
+Though when you add in other styles into your original output image, make sure you run the same Neural-Style settings, but with all the style images that were used in the original Neural-Style outputs, for U-Pres
+
+
+
+
+---
