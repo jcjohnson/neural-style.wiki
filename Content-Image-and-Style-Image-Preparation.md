@@ -37,3 +37,18 @@ As you can see in the above comparison, changing the resolution of the content i
 ![](https://i.imgur.com/12zmkHN.jpg)
 
 As you can see in the above comparison, changing the resolution of the style image degrades the output quality. 
+
+
+---
+
+**Output Image Processing:**
+
+---
+
+Making your output image look better with [GIMP](https://www.gimp.org/):
+
+* [White Balance](https://docs.gimp.org/en/gimp-layer-white-balance.html) 
+
+* [Color Enhance](https://docs.gimp.org/en/plug-in-color-enhance.html).
+
+---
