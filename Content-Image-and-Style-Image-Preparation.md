@@ -57,7 +57,11 @@ Making your output image look better with [GIMP](https://www.gimp.org/):
 ![](https://i.imgur.com/PIQzzQ6.png)
 
 
-Though when you add in other styles into your original output image, make sure you run the same Neural-Style settings, but with all the style images that were used in the original Neural-Style outputs, for U-Pres.
+This is a test of an experimental idea using the exact same method as the tiling method in Adobe InDesign described on this page: https://github.com/jcjohnson/neural-style/wiki/Techniques-For-Increasing-Image-Quality-Without-Buying-a-Better-GPU
+
+Instead of creating tiles, I made rectangles across specific parts if the image. I then placed multiple content images that had been run in Neural-Style with different style, in their own layer. I then copied them individually into specific rectangles and used the basic feather (2p1) and choke 8% to blend them into the image. The image_size value stayed the same for every style image used with the content image.
+
+Some of the added parts from other style images used on the content image, blend in extremely well while others really stand stand out. I think this concept could be used to subtly enhance various images.
 
 
 ![](https://i.imgur.com/P8Gnwyi.png)
