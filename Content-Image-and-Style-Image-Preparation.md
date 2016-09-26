@@ -71,7 +71,7 @@ Some of the added parts from other style images used on the content image, blend
 ![](https://i.imgur.com/ddHaNpq.png)
 
 
-The full output images from which the squares and ovals are from, can be found [here](https://imgur.com/a/BrAPx). The style and content images can be found [here](https://imgur.com/a/WVC50).
+The full output images from which the rectangles are from, can be found [here](https://imgur.com/a/BrAPx). The style and content images can be found [here](https://imgur.com/a/WVC50).
 
 
 
