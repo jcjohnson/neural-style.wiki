@@ -86,5 +86,6 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 
 ![](https://i.imgur.com/Qkz2KHe.jpg)
 
+(Note the changes to the right eye between iterations) 
 
 ---
