@@ -79,3 +79,12 @@ The full output images from which the rectangles are from, can be found [here](h
 
 
 ---
+
+The more iterations you run, the more "clear/clean" the output image gets. The amount by which the output becomes more "clear/clean", lowers as the iteration count gets higher. So eventually more iterations wont't help. 
+
+An example of the changing output from iteration 50 to iteration 6050, can be seen below:
+
+![](https://i.imgur.com/Qkz2KHe.jpg)
+
+
+---
