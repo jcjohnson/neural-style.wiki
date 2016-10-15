@@ -89,3 +89,10 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 (Note the changes to the right eye between iterations) 
 
 ---
+
+**Hints/Tips:**
+
+van Gogh's [Starry Night](https://en.wikipedia.org/wiki/The_Starry_Night) painting has been observed to work really well on winter/snowy content images.
+
+---
+---
