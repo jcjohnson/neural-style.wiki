@@ -80,6 +80,10 @@ The full output images from which the rectangles are from, can be found [here](h
 
 ---
 
+**Iteration Count And Quality:**
+
+---
+
 The more iterations you run, the more "clear/clean" the output image gets. The amount by which the output becomes more "clear/clean", lowers as the iteration count gets higher. So eventually more iterations wont't help. 
 
 An example of the changing output from iteration 50 to iteration 6050, can be seen below:
@@ -91,6 +95,8 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 ---
 
 **Hints/Tips:**
+
+---
 
 van Gogh's [Starry Night](https://en.wikipedia.org/wiki/The_Starry_Night) painting has been observed to work really well on winter/snowy content images.
 
