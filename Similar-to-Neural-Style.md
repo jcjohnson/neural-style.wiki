@@ -107,3 +107,16 @@ crowsonkb's [Style_Transfer](https://github.com/crowsonkb/style_transfer)
 [Neural-Art Mini: Using SqueezeNet](https://github.com/pavelgonchar/neural-art-mini)
 
 ---
+
+[iGAN: Interactive Image Generation via Generative Adversarial Networks](https://github.com/junyanz/iGAN)
+
+* A deep learning software that easily generates images with a few brushstrokes (from UC Berkeley and Adobe CTL)
+
+
+* iGAN (aka. interactive GAN) is the author's implementation of interactive image generation interface described in:
+"Generative Visual Manipulation on the Natural Image Manifold"
+Jun-Yan Zhu, Philipp Krähenbühl, Eli Shechtman, Alexei A. Efros
+In European Conference on Computer Vision (ECCV) 2016
+
+
+---
