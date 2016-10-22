@@ -118,5 +118,6 @@ crowsonkb's [Style_Transfer](https://github.com/crowsonkb/style_transfer)
 Jun-Yan Zhu, Philipp Krähenbühl, Eli Shechtman, Alexei A. Efros
 In European Conference on Computer Vision (ECCV) 2016
 
+* Realistic Photoshop with two adversarial neural networks. 
 
 ---
