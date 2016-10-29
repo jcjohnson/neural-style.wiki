@@ -121,3 +121,19 @@ In European Conference on Computer Vision (ECCV) 2016
 * Realistic Photoshop with two adversarial neural networks. 
 
 ---
+
+[titu1994's Neural-Style-Transfer](https://github.com/titu1994/Neural-Style-Transfer)
+
+* Implementation of Neural Style Transfer in Keras 1.1.0 (Theano backend tested, Tensorflow support present but not tested)
+
+* Implements the original [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) paper in Network.py and and an improved version of the above paper [Improving the Neural Algorithm of Artistic Style](https://arxiv.org/abs/1605.04603) in INetwork.py
+
+* Implements Color Transfer from the paper [Preserving Color in Neural Artistic Style Transfer](https://arxiv.org/abs/1606.05897) and Masked Style Transfer from the paper [Show, Divide and Neural: Weighted Style Transfer](http://cs231n.stanford.edu/reports2016/208_Report.pdf)
+
+* Provides helper scripts to accomplish color transfer, masked color transfer and masked style transfer after the final image has been generated in color_transfer.py and mask_transfer.py scripts
+
+* Includes Keras scripts for Neural Doodle generation which is a re-implementation of jcjohnson's [Neural-Doodle](https://github.com/alexjc/neural-doodle)
+
+* Provides a Script Helper program that runs on Windows or Linux (using Mono) for easy selection of images, alteration of parameters and ensures correct syntax when executing the script.
+
+--- 
