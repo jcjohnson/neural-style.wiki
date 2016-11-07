@@ -9,6 +9,7 @@ Welcome to the neural-style wiki!
 - [List of Nvidia GPUs ordered by CUDA cores and memory] (https://gist.github.com/cavinsmith/ed92fee35d44ef91e09eaa8775e3284e)
 - [Finding the right parameters without breaking a sweat] 
 (https://github.com/bododge/neural-style-gradient)
+- Various [scripts that enhance Neural-Style](https://github.com/jcjohnson/neural-style/wiki/Scripts)
 - [Similar to Neural Style](https://github.com/jcjohnson/neural-style/wiki/Similar-to-Neural-Style)
 - [Reddit community for sharing neural network art](https://www.reddit.com/r/deepdream/)
 
