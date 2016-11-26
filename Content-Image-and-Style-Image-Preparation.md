@@ -52,6 +52,8 @@ GIMP is a [foss](https://en.wikipedia.org/wiki/Free_and_open-source_software) al
 
 * [Color Enhance](https://docs.gimp.org/en/plug-in-color-enhance.html).
 
+* [Brightness-Contrast](https://docs.gimp.org/en/gimp-tool-brightness-contrast.html)
+
 ---
 
 **Multi-Style Combination:**
