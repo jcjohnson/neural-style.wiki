@@ -77,16 +77,10 @@ crowsonkb's [Style_Transfer](https://github.com/crowsonkb/style_transfer)
 
 ---
 
+[Neural-Style-TF](https://github.com/cysmith/neural-style-tf)
 
-[Neural-Style in Tensor flow](https://github.com/anishathalye/neural-style)
+- It's basically a Tensorflow version of Neural-Style and Artistic-Videos, combined into a single project. It shares almost all of the same features, and it has support for semantic style transfer.  
 
-- An implementation of neural style in TensorFlow.
-
-- This implementation is a lot simpler than a lot of the other ones out there, thanks to TensorFlow's really nice API and automatic differentiation.
-
-- TensorFlow doesn't support L-BFGS (which is what the original authors used), so we use Adam. This may require require a little bit more hyperparameter tuning to get nice results.
-
-- TensorFlow seems to be slower than a lot of the other deep learning frameworks out there. I'm sure this implementation could be improved, but it would probably take improvements in TensorFlow itself as well to get it to operate at the same speed as other implementations. As of now, it seems to be around 3x slower than implementations using Torch.
 
 ---
 
