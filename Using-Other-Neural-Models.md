@@ -274,11 +274,11 @@ Model file: vgg19_cvgj_iter_300000.caffemodel
 
 Proto file: deploy.prototxt
 
-Layers used: _relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
 Basic command:    
 
-    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19_cvgj_iter_300000.caffemodel -proto_file models/deploy.prototxt -content_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer# -style_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer#
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19_cvgj_iter_300000.caffemodel -proto_file models/deploy.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
 Source: [Model File](https://upload.uni-jena.de/data/58492f22e522a0.52501987/vgg19_cvgj_iter_300000.caffemodel) [Prototxt File](https://github.com/cvjena/cnn-models/tree/master/VGG19_cvgj) [Github Page](https://github.com/cvjena/cnn-models)
 
