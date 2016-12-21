@@ -265,6 +265,25 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 ---
 
+**VGG19_cvgj** by ** the Computer Vision Group from the Friedrich-Schiller-Universität Jena**
+
+A VGG19 (or 16?) model trained with batch normalization added with the standard ImageNet data set using 1000 categories. It has not been tested in Neural-Style yet, so information about resource usage and how it affects outputs, does not exist at the moment. 
+
+
+Model file: vgg19_cvgj_iter_300000.caffemodel
+
+Proto file: deploy.prototxt
+
+Layers used: _relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_,_relulayer#_
+
+Basic command:    
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19_cvgj_iter_300000.caffemodel -proto_file models/deploy.prototxt -content_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer# -style_layers relulayer#,relulayer#,relulayer#,relulayer#,relulayer#
+
+Source: [Model File](https://upload.uni-jena.de/data/58492f22e522a0.52501987/vgg19_cvgj_iter_300000.caffemodel) [Prototxt File](https://github.com/cvjena/cnn-models/tree/master/VGG19_cvgj) [Github Page](https://github.com/cvjena/cnn-models)
+
+---
+
 Download all of the models listed from NIN to DeepLab V1 by pasting this into the terminal: 
 
 https://gist.github.com/ProGamerGov/ccf80be4b63f62dd6cf60db0b5c7ddbf
