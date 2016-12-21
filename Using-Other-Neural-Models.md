@@ -265,7 +265,7 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 ---
 
-**VGG19_cvgj** by ** the Computer Vision Group from the Friedrich-Schiller-Universität Jena**
+**VGG19_cvgj** by **Computer Vision Group from the Friedrich-Schiller-Universität Jena**
 
 A VGG19 (or 16?) model trained with batch normalization added with the standard ImageNet data set using 1000 categories. It has not been tested in Neural-Style yet, so information about resource usage and how it affects outputs, does not exist at the moment. 
 
