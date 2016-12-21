@@ -86,7 +86,7 @@ The full output images from which the rectangles are from, can be found [here](h
 
 ---
 
-The more iterations you run, the more "clear/clean" the output image gets. The amount by which the output becomes more "clear/clean", lowers as the iteration count gets higher. So eventually more iterations wont't help. 
+The more iterations you run, the more "clear/clean" the output image gets. The amount by which the output becomes more "clear/clean", lowers as the iteration count gets higher. So eventually more iterations wont't help. The optimal number of iterations, is dependent on the chosen Neural-Style parameters.  
 
 An example of the changing output from iteration 50 to iteration 6050, can be seen below:
 
@@ -100,6 +100,8 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 
 ---
 
-van Gogh's [Starry Night](https://en.wikipedia.org/wiki/The_Starry_Night) painting has been observed to work really well on winter/snowy content images. The blue colors in Starry Night, seem to blend well with white snow. 
+* van Gogh's [Starry Night](https://en.wikipedia.org/wiki/The_Starry_Night) painting has been observed to work really well on winter/snowy content images. The blue colors in Starry Night, seem to blend well with white snow. 
+
+* The lighting in your content image will affect the output. Content luminescence matters when choosing a content image.
 
 ---
