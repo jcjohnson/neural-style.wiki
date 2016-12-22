@@ -27,3 +27,9 @@
 * This bash scripts creates a gradient of style transfer images using jcjohnson's neural-style script. This is intended to help anyone who wants to use the NIN model and figure out the best parameters. The .sh file is well commented so you should have an easy time making edits to whatever you like. 
 
 ---
+
+[multires.sh](https://gist.github.com/jcjohnson/ca1f29057a187bc7721a3a8c418cc7db)
+
+* A simple script made by jcjohnson which slowly increases output image_size while using each output as the init_image value of the next run through with Neural-Style. 
+
+---
