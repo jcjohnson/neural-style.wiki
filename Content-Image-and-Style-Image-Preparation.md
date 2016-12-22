@@ -4,7 +4,7 @@ By modifying the style image or content image, you can change the output image p
 
 **Content Image:** 
 
-- Waifu2x can be used to increase the quality of your style image, resulting in a better output image.
+- Waifu2x can be used to increase the quality of your content image, resulting in a better output image.
 
 - Manipulating the image colors.
 
