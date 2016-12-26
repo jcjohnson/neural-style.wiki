@@ -104,4 +104,6 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 
 * The lighting in your content image will affect the output. Content luminescence matters when choosing a content image.
 
+* Objects/particles like snow, confetti, etc... will normally be mostly removed by Neural-Style when applying the style. 
+
 ---
