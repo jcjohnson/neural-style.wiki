@@ -33,3 +33,10 @@
 * A simple script made by jcjohnson which slowly increases output image_size while using each output as the init_image value of the next run through with Neural-Style. 
 
 ---
+
+[multiscale-nueral-style](https://github.com/bododge/multiscale-nueral-style)
+
+
+* A companion shell script for automating and creating a series of neural style images starting with a smaller size and cycling the way up through larger sizes, and defining logic for upsizing operation with a few memory saving tricks along the way. This script was inspired by [jcjohnson's example multires script](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
+
+---
