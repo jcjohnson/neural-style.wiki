@@ -106,4 +106,6 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 
 * Objects/particles like snow, confetti, etc... will normally be mostly removed by Neural-Style when applying the style. 
 
+* Content images that have motion blur, will normally be fixed during the style transfer process. I am not sure as to what the extent of the Neural-Style's blur fixing capabilities are though.
+
 ---
