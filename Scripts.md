@@ -8,7 +8,7 @@
 
 ---
 
-[Neural-Delta](https://gist.github.com/htoyryla/cd0e75ab148a8e526b58e24826ce23a4) 
+* [Neural-Delta](https://gist.github.com/htoyryla/cd0e75ab148a8e526b58e24826ce23a4) 
 
 * Posted by htoyryla [here](https://github.com/jcjohnson/neural-style/issues/325)
 
