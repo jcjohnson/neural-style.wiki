@@ -40,3 +40,9 @@
 * A companion shell script for automating and creating a series of neural style images starting with a smaller size and cycling the way up through larger sizes, and defining logic for upsizing operation with a few memory saving tricks along the way. This script was inspired by [jcjohnson's example multires script](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
 
 ---
+
+[Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/)
+
+A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style). 
+
+---
