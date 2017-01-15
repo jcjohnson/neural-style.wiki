@@ -100,6 +100,8 @@ Adobe InDesign Tiling
 
 An automated version of this process which uses free and open source software, can be found here: https://github.com/0000sir/larger-neural-style
 
+A fork of the larger-neural-style script can be found here: https://github.com/ProGamerGov/Neural-Tile
+
 ---
 
 **Upres and Tiling Naming Conventions:**
