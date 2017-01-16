@@ -43,6 +43,10 @@
 
 [Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/)
 
-A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style). 
+* A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style).
+
+* Solves all of the issues that the Larger-Neural-Style script had. The math behind the tiling process has also been completely redone. 
+
+* Supports multires and features different variations of the script for different tile combos. For example: 3x3, 2x2, 2x1, and 1x2 tiles.
 
 ---
