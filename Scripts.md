@@ -23,6 +23,12 @@
 
 ---
 
+[Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom) 
+
+* For creating endless zooming gifs/videos with Neural-Style, like those seen in Deepdream projects.
+
+---
+
 [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style)
 
 * It creates larger Neural-Style images through automated tiling. 
@@ -35,13 +41,7 @@
 
 * Posted by htoyryla [here](https://github.com/jcjohnson/neural-style/issues/325)
 
-* It is used instead of neural-style.lua
-
----
-
-[Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom) 
-
-* For creating endless zooming gifs/videos with Neural-Style, like those seen in Deepdream projects.
+* It is used instead of the default neural-style.lua
 
 ---
 
