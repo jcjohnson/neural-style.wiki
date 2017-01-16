@@ -1,5 +1,28 @@
 ---
 
+[Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/)
+
+* A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style).
+
+* Solves all of the issues that the Larger-Neural-Style script had. The math behind the tiling process has also been completely redone. 
+
+* Supports multires and features different variations of the script for different tile combos. For example: 3x3, 2x2, 2x1, and 1x2 tiles.
+
+---
+
+[multiscale-nueral-style](https://github.com/bododge/multiscale-nueral-style)
+
+
+* A companion shell script for automating and creating a series of neural style images starting with a smaller size and cycling the way up through larger sizes, and defining logic for upsizing operation with a few memory saving tricks along the way. This script was inspired by [jcjohnson's example multires script](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
+
+---
+
+[multires.sh](https://gist.github.com/jcjohnson/ca1f29057a187bc7721a3a8c418cc7db)
+
+* A simple script made by jcjohnson which slowly increases output image_size while using each output as the init_image value of the next run through with Neural-Style. 
+
+---
+
 [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style)
 
 * It creates larger Neural-Style images through automated tiling. 
@@ -25,28 +48,5 @@
 [Neural-Style-Gradient](https://github.com/bododge/neural-style-gradient)
 
 * This bash scripts creates a gradient of style transfer images using jcjohnson's neural-style script. This is intended to help anyone who wants to use the NIN model and figure out the best parameters. The .sh file is well commented so you should have an easy time making edits to whatever you like. 
-
----
-
-[multires.sh](https://gist.github.com/jcjohnson/ca1f29057a187bc7721a3a8c418cc7db)
-
-* A simple script made by jcjohnson which slowly increases output image_size while using each output as the init_image value of the next run through with Neural-Style. 
-
----
-
-[multiscale-nueral-style](https://github.com/bododge/multiscale-nueral-style)
-
-
-* A companion shell script for automating and creating a series of neural style images starting with a smaller size and cycling the way up through larger sizes, and defining logic for upsizing operation with a few memory saving tricks along the way. This script was inspired by [jcjohnson's example multires script](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
-
----
-
-[Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/)
-
-* A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style).
-
-* Solves all of the issues that the Larger-Neural-Style script had. The math behind the tiling process has also been completely redone. 
-
-* Supports multires and features different variations of the script for different tile combos. For example: 3x3, 2x2, 2x1, and 1x2 tiles.
 
 ---
