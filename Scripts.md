@@ -1,5 +1,13 @@
 ---
 
+[Neural-Graph](https://github.com/ProGamerGov/Neural-Graph)
+
+* Feature a modified neural_style.lua script that creates a more CSV friendly terminal output. 
+
+* Simple graphing script to graph the loss values. 
+
+---
+
 [Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/)
 
 * A fork of [Larger-Neural-Style](https://github.com/0000sir/larger-neural-style).
