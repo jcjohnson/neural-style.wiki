@@ -29,6 +29,8 @@
 
 * A simple script made by jcjohnson which slowly increases output image_size while using each output as the init_image value of the next run through with Neural-Style. 
 
+* More information the multires script can be found [here](https://github.com/jcjohnson/neural-style/issues/351).
+
 ---
 
 [Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom) 
