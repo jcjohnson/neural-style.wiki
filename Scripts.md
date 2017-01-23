@@ -55,6 +55,16 @@
 
 ---
 
+[convis](https://github.com/htoyryla/convis)
+
+* A tool to visualize convolutional layer activations on an input image.
+
+* Creates images in which the input image is highlighted by each filter in the given conv layer.
+
+* It basically lets you see what Neural-Style sees on an image.
+
+---
+
 [Neural-Style-Gradient](https://github.com/bododge/neural-style-gradient)
 
 * This bash scripts creates a gradient of style transfer images using jcjohnson's neural-style script. This is intended to help anyone who wants to use the NIN model and figure out the best parameters. The .sh file is well commented so you should have an easy time making edits to whatever you like. 
