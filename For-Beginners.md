@@ -31,6 +31,6 @@
 
 ---
 
-* [Neural-Style scripts](https://github.com/jcjohnson/neural-style/wiki/Scripts) are essentially add-ons for Neural-Style. Though in some cases, they are actual modifications of the Neural-Style, instead of new ways to use the normal code.  
+* [Neural-Style scripts](https://github.com/jcjohnson/neural-style/wiki/Scripts) are essentially add-ons for Neural-Style. Though in some cases, they are actual modifications of the Neural-Style code, instead of new ways to use the normal code.  
 
 ---
