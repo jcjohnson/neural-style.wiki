@@ -8,10 +8,16 @@
 
 * I would also suggest using a `-seed` value of your choice, or a random value. The `-seed` value will let you run the exact same command again, to create the exact same image. This is useful for experimenting with parameters, while ruling out changes due to the default random `-seed` value that Neural-Style uses.
 
+* The `-save_iter` can be used to monitor the progress of Neural-Style, and to make sure your chosen parameters are working. By default, the `-save_iter` command is set to output an image every 100 iterations, though I have found that setting it to output an image every 50 iterations works better for debugging.
+
+* The final output image doesn't have to be your chosen artwork piece to share. By using the `-save_iter` command effectively, you can end up with many different variations of your output image saved at different iterations. For example, I had a nice output image that looked the best at 50 iterations, and at 400 iterations, so while the two images are a bit different, I kept them both to share. 
+
+
+
 
 ---
 
-Content And Style Image: 
+#Content And Style Image: 
 
 ---
 
@@ -21,7 +27,7 @@ Content And Style Image:
 
 ---
 
-Scripts:
+#Scripts:
 
 ---
 
