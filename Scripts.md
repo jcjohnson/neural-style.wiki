@@ -1,8 +1,14 @@
 ---
 
+[Neural-Display](https://github.com/ProGamerGov/Neural-Display)
+
+* Display your styled outputs alongside the content and style image(s) in a single image.
+
+---
+
 [Neural-Graph](https://github.com/ProGamerGov/Neural-Graph)
 
-* Feature a modified neural_style.lua script that creates a more CSV friendly terminal output. 
+* Features a modified neural_style.lua script that creates a more [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) friendly terminal output. 
 
 * Simple graphing script to graph the loss values. 
 
