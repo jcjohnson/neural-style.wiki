@@ -2,7 +2,7 @@
 
 [Neural-Display](https://github.com/ProGamerGov/Neural-Display)
 
-* Display your styled outputs alongside the content and style image(s) in a single image.
+* Display your styled outputs alongside their content and style image(s), in a single image.
 
 ---
 
