@@ -30,13 +30,16 @@ By modifying the style image or content image, you can change the output image p
 
 ![](https://i.imgur.com/aZi9a67.jpg)
 
-As you can see in the above comparison, changing the resolution of the content image creates interesting results. The neural net is able to predict what the image would look like if it were a higher resolution. As the resolution of the content image is lowered, it becomes more difficult for the neural net to predict what the content image would look like if it were a higher quality. Keep in mind that the model used in the above example image, was trained on 224x224 images. The comparison image is of the output's at iteration 50. The comparisons at iteration 250 and iteration 500, can be viewed here: https://imgur.com/a/vA95Y  
+* As you can see in the above comparison, changing the resolution of the content image creates interesting results. The neural net is able to predict what the image would look like if it were a higher resolution. As the resolution of the content image is lowered, it becomes more difficult for the neural net to predict what the content image would look like if it were a higher quality. Keep in mind that the model used in the above example image, was trained on 224x224 images. The comparison image is of the output's at iteration 50. The comparisons at iteration 250 and iteration 500, can be viewed here: https://imgur.com/a/vA95Y  
+
+* Note that while the output won't be blurry with a low quality content image, the content image quality still affects your final output. 
+
 
 ---
 
 ![](https://i.imgur.com/12zmkHN.jpg)
 
-As you can see in the above comparison, changing the resolution of the style image degrades the output quality. 
+* As you can see in the above comparison, changing the resolution of the style image degrades the output quality. 
 
 ---
 
