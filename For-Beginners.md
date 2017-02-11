@@ -12,6 +12,7 @@
 
 * The final output image doesn't have to be your chosen artwork piece to share. By using the `-save_iter` command effectively, you can end up with many different variations of your output image saved at different iterations. For example, I had a nice output image that looked the best at 50 iterations, and at 400 iterations, so while the two images are a bit different, I kept them both to share. 
 
+* An interesting Neural-Style phenomenon is increasing or decreasing both content and style weight so that their ratio stays the same. Many of us know that doing that gives different results. Higher absolute weights results in higher loss which gives higher gradients which again result in larger changes per iteration (similar to a higher learning rate). [Source](https://github.com/jcjohnson/neural-style/pull/374#issuecomment-277923824)
 
 
 
