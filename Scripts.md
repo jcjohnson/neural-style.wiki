@@ -1,5 +1,24 @@
 ---
 
+[Neural-Tools](https://github.com/ProGamerGov/Neural-Tools)
+
+* This project currently implements Scale Control, and Color Control (also known as luminance transfer) in Neural-Style using external Python scripts. The external scripts allow for the features to be used on pretty much any other style transfer system. 
+
+* The features come from the [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865) research paper.
+
+
+---
+
+[nt_yuv_hist.lua](https://gist.github.com/htoyryla/af9de7a712d74d12f5d3acc7725e6229)
+
+* See this [comment here](https://github.com/jcjohnson/neural-style/issues/376#issuecomment-280848046), for more information. 
+
+* This modified version of neural_style.lua implements luminance style transfer. 
+
+* The feature idea comes from the [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865) research paper.
+
+---
+
 [Neural-Display](https://github.com/ProGamerGov/Neural-Display)
 
 * Display your styled outputs alongside their content and style image(s), in a single image.
