@@ -2,7 +2,7 @@
 
 [Neural-Tools](https://github.com/ProGamerGov/Neural-Tools)
 
-* This project currently implements Scale Control, and Color Control (also known as luminance transfer) in Neural-Style using external Python scripts. The external scripts allow for the features to be used on pretty much any other style transfer system. 
+* This project currently implements Scale Control, and Color Control (Luminance-Only style transfer, and color matching with histogram matching) in Neural-Style using external Python scripts. The external scripts allow for the features to be used on pretty much any other style transfer system. 
 
 * The features come from the [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865) research paper.
 
