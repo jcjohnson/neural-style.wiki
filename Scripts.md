@@ -1,5 +1,15 @@
 ---
 
+[neural_mirage5.lua](https://gist.github.com/htoyryla/806ca4d978f0528114282cd00022ad71)
+
+* This modified version of neural_style.lua is based on htoyryla's blog post [here](http://liipetti.net/erratic/2016/04/20/getting-the-space-back/).
+
+* This modified version of neural_style.lua adds two new features. It allows the user to use a model's FC Layers for using in style transfer. The weight of the FC Layers can be independently controlled with the new `-fc_weight` command, while the normal content and style transfer layers are controlled with the normal `-content_weight`, and `-style_weight` commands.
+
+* The other feature this modified neural_style.lua adds, is the ability to display what the network is seeing in terms of what classes it was trained on. Though this feature only works with models that have an associated class list text file. 
+
+---
+
 [Neural-Tools](https://github.com/ProGamerGov/Neural-Tools)
 
 * This project currently implements Scale Control, and Color Control (Luminance-Only style transfer, and color matching with histogram matching) in Neural-Style using external Python scripts. The external scripts allow for the features to be used on pretty much any other style transfer system. 
