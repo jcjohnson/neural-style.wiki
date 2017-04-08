@@ -1,5 +1,23 @@
 ---
 
+[deep-photo-styletransfer](https://github.com/martinbenson/deep-photo-styletransfer)
+
+- Based on the Deep Photo Style Transfer research paper, here: https://arxiv.org/abs/1703.07511
+
+- Photo-realistic changes to images, via special modifications to Neural-Style's code.
+
+---
+
+[NeuralImageSynthesis](https://github.com/leongatys/NeuralImageSynthesis)
+
+- Based on the Controlling Perceptual Factors in Neural Style Transfer research paper, here: https://arxiv.org/abs/1611.07865
+
+- Adds Spatial Control, Color Control, and a whole bunch of other features to style transfer systems. 
+
+- Based on Neural-Style's code, but heavily modified. 
+
+---
+
 [Fast-Neural-Style](https://github.com/jcjohnson/fast-neural-style)
 
 - The paper builds on A Neural Algorithm of Artistic Style by Leon A. Gatys, Alexander S. Ecker, and Matthias Bethge by training feedforward neural networks that apply artistic styles to images. After training, our feedforward networks can stylize images hundreds of times faster than the optimization-based method presented by Gatys et al.
