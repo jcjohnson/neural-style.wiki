@@ -1,6 +1,18 @@
 ---
 
-[deep-photo-styletransfer](https://github.com/martinbenson/deep-photo-styletransfer)
+martinbenson's [deep-photo-styletransfer](https://github.com/martinbenson/deep-photo-styletransfer)
+
+- A fork of luanfujun's code which removes the Matlab dependency. 
+
+- The code is updated to match the current Neural-Style code, so that it is more memory efficient than luanfujun's code. 
+
+- Based on the Deep Photo Style Transfer research paper, here: https://arxiv.org/abs/1703.07511
+
+- Photo-realistic changes to images, via special modifications to Neural-Style's code.
+
+---
+
+luanfujun's [deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer)
 
 - Based on the Deep Photo Style Transfer research paper, here: https://arxiv.org/abs/1703.07511
 
