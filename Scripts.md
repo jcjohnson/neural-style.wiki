@@ -16,6 +16,8 @@
 
 * The features come from the [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865) research paper.
 
+* The Neural-Tools wiki (includes extensive usage information and results for comparison with normal style transfer), can be found [here](https://github.com/ProGamerGov/Neural-Tools).
+
 
 ---
 
