@@ -10,6 +10,8 @@ martinbenson's [deep-photo-styletransfer](https://github.com/martinbenson/deep-p
 
 - Photo-realistic changes to images, via special modifications to Neural-Style's code.
 
+- The deep-photo-styletransfer wiki can be found [here](https://github.com/martinbenson/deep-photo-styletransfer/wiki)
+
 ---
 
 luanfujun's [deep-photo-styletransfer](https://github.com/luanfujun/deep-photo-styletransfer)
