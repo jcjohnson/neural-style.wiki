@@ -1,5 +1,13 @@
 ---
 
+[Protobuf-Dreamer](https://github.com/ProGamerGov/Protobuf-Dreamer)
+
+- Based on the [DreamCanvas](https://github.com/jnordberg/dreamcanvas) code, which is based on the [Tensorflow DeepDream tutorial code](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples/tutorials/deepdream). 
+
+- Able to generate images of any size, on both CPU, and GPU, with any hardware that supports Tensorflow. This includes running Ubuntu in a VM like VirtualBox.
+
+---
+
 martinbenson's [deep-photo-styletransfer](https://github.com/martinbenson/deep-photo-styletransfer)
 
 - A fork of luanfujun's code which removes the Matlab dependency. 
