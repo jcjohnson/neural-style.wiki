@@ -1,5 +1,11 @@
 ---
 
+[neural_style_time.lua](https://gist.github.com/ProGamerGov/0209dc0b0ab80a286d961a7e3bfaa271)
+
+* This modified version of neural_style.lua adds the ability to keep track of elapsed time with the use of the `-time` parameter. This new parameter is used in a similar way to the existing -normalize_gradients parameter, as it doesn't not take any values or strings, and instead the time keeping feature is enabled simply by using it.
+
+---
+
 [neural_mirage5.lua](https://gist.github.com/htoyryla/806ca4d978f0528114282cd00022ad71)
 
 * This modified version of neural_style.lua is based on htoyryla's blog post [here](http://liipetti.net/erratic/2016/04/20/getting-the-space-back/).
