@@ -111,4 +111,6 @@ An example of the changing output from iteration 50 to iteration 6050, can be se
 
 * Content images that have motion blur, will normally be fixed during the style transfer process. I am not sure as to what the extent of the Neural-Style's blur fixing capabilities are though.
 
+* Using Neural-Style's ability to increase the resolution/quality of a content image, opens up interesting ways to use content images created by GANs, because (at least at the momement) GANs cannot create larger images without large amounts of time and GPU resources. 
+
 ---
