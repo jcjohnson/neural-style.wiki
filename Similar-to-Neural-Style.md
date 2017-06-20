@@ -1,5 +1,13 @@
 ---
 
+[Neural-Style-Transfer-Papers](https://github.com/ycjing/Neural-Style-Transfer-Papers) 
+
+* Based on the Neural Style Transfer : A Review paper, here: https://arxiv.org/abs/1705.04058
+
+* Contains a summary of papers and corresponding codes related with Neural Style.
+
+---
+
 [HyperGAN](https://github.com/255BITS/HyperGAN) 
 
 * A versatile GAN([generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_networks)) implementation focused on scalability and ease-of-use.
