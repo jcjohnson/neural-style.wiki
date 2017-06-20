@@ -1,5 +1,15 @@
 ---
 
+[HyperGAN](https://github.com/255BITS/HyperGAN) 
+
+* A versatile GAN([generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_networks)) implementation focused on scalability and ease-of-use.
+
+* Uses Tensorflow and can be installed via pip. 
+
+* Features many different GAN types, and complimentary features. 
+
+---
+
 [Protobuf-Dreamer](https://github.com/ProGamerGov/Protobuf-Dreamer)
 
 - Based on the [DreamCanvas](https://github.com/jnordberg/dreamcanvas) code, which is based on the [Tensorflow DeepDream tutorial code](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples/tutorials/deepdream). 
