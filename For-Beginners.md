@@ -28,6 +28,12 @@
 
 ---
 
+#Troubleshooting: 
+
+If you end up getting loss values appearing as `nan` or `inf`, you can try changing the `-image_size` value ever so slightly to resolve the issue.
+
+---
+
 #Scripts:
 
 ---
