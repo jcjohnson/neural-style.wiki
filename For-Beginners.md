@@ -6,7 +6,9 @@
 
 * The `-init` parameter is by default set to `random`, though from what I have seen, most people get better results by setting it to `image`.
 
-* I would also suggest using a `-seed` value of your choice, or a random value. The `-seed` value will let you run the exact same command again, to create the exact same image. This is useful for experimenting with parameters, while ruling out changes due to the default random `-seed` value that Neural-Style uses.
+* I would also suggest using a `-seed` value of your choice, or a random value. The `-seed` value will let you run the exact same command again, to create the exact same image. This is useful for experimenting with parameters, while ruling out changes due to the default random `-seed` value that Neural-Style uses. 
+
+* Make sure to save the parameters you use in something like a text file, so that you can refer back to them and learn from them, in the future.
 
 * The `-save_iter` can be used to monitor the progress of Neural-Style, and to make sure your chosen parameters are working. By default, the `-save_iter` command is set to output an image every 100 iterations, though I have found that setting it to output an image every 50 iterations works better for debugging.
 
@@ -18,7 +20,7 @@
 
 * Having the same style image multiple times like for example: `-style_image style1.png,style1.png,style2.png`, will also change the output image, as you are adjusting the style blend weights in a different way than how the `-style_blend_weights` command adjusts the blending weights.  
 
-
+* VGG-16 models seem to generally produce "smoother" results, than VGG-19 which create more fine details.  
 
 ---
 
