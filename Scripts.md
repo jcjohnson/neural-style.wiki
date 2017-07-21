@@ -6,6 +6,45 @@
 
 ---
 
+[Multi-Region Spatial Control in Neural-Style (Semantically Segmented/Masked Style Transfer)](https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93)
+
+## New Parameters: 
+
+`-color_codes` 
+
+* Ex: `blue,green,black,white,red,yellow,grey,lightblue,purple`
+
+`-content_seg`
+
+* Ex: `content_mask.png` 
+
+`-style_seg`
+
+* Ex: `style_mask.png` or `style_mask_1.png,style_mask_2.png`
+
+## How To Use Segmented Style Transfer: 
+
+* Using the wiki guides I created here: https://github.com/martinbenson/deep-photo-styletransfer/wiki, you can create the required style image masks, and content image masks, with freely available and open source tools. These guides should be extremely simple, and thus those without a lot of experience with GIMP, should still find mask creation easy. 
+
+* The `-content_seg` and `-style_seg` parameters must be used together. These parameters are what you use your image masks with. 
+
+* The "-color_codes" parameter helps lower GPU memory usage. To lower the GPU memory usage, only list the colors you used in your content mask. Any unused colors in your style mask(s) are not needed, and thus can be omitted to improve performance. 
+
+* Each region uses the same parameters and the modified code does not support region specific parameters. 
+
+*  There are 9 different color regions, "blue,green,black,white,red,yellow,grey,lightblue,purple". This image contains all of them, which you can use to copy the desired mask colors from: https://i.imgur.com/52f4WIo.png
+
+## Known Issues: 
+
+* The more content region you use, the more GPU resources are required. 
+
+* The NIN model does not work with the code. Any help with solving this issue would be appreciated.
+
+* If you are using the G'MIC/GIMP method for mask image creation, than installing G'MIC on OSX/macOS may require some troubleshooting as per an issue reported by a user here: [issue #35](https://github.com/martinbenson/deep-photo-styletransfer/issues/35)
+
+
+---
+
 [neural_style_time.lua](https://gist.github.com/ProGamerGov/0209dc0b0ab80a286d961a7e3bfaa271)
 
 * This modified version of neural_style.lua adds the ability to keep track of elapsed time with the use of the `-time` parameter. This new parameter is used in a similar way to the existing -normalize_gradients parameter, as it doesn't not take any values or strings, and instead the time keeping feature is enabled simply by using it.
