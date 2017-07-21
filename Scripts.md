@@ -1,5 +1,11 @@
 ---
 
+[neural-channels.lua](https://gist.github.com/htoyryla/fe6dd64611638b3db89755d68735d3e3)
+
+* This modified version of neural_style.lua adds the ability to manipulate the channels, used by each layer. It's basically selected channels emphasis, similar to how DeepDream images can be created with specific content using specific channels (Like in the Tensorflow DeepDream examples on the Tensorflow Github page.)
+
+---
+
 [neural_style_time.lua](https://gist.github.com/ProGamerGov/0209dc0b0ab80a286d961a7e3bfaa271)
 
 * This modified version of neural_style.lua adds the ability to keep track of elapsed time with the use of the `-time` parameter. This new parameter is used in a similar way to the existing -normalize_gradients parameter, as it doesn't not take any values or strings, and instead the time keeping feature is enabled simply by using it.
