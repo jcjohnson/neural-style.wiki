@@ -38,7 +38,7 @@
 
 * Normally style transfer that has extremely bright or extremely dark colors, runs into issues. But using content and style images with similar shapes/content, can alleviate these issues. These [Histogram Matching Scripts](https://github.com/ProGamerGov/Neural-Tools) also try to modify the brightest and darkest colors, and thus can be used to help alleviate the issues with dark and light colors. 
 
-* Style and content images seem to blend better when they share complimentary, or similar geometry and shapes (that are also similar sizes). 
+* Style and content images seem to blend better when they share complimentary, or similar geometry and shapes (that are also similar sizes). Though this is more of a possible guideline, and it does not apply to every combination of content and style image(s). 
 
 * Motion blur, or any other filter or lens that makes some of an image blurry, can and will be made non-blurry by the style transfer process, if the image is used as a content image. 
 
