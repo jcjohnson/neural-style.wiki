@@ -42,6 +42,8 @@
 
 * Motion blur, or any other filter or lens that makes some of an image blurry, can and will be made non-blurry by the style transfer process, if the image is used as a content image. 
 
+* Some art mediums seem to work really well as content images, though the exact mediums (realistic painting?) and the reason why, are still a mystery. 
+
 ---
 
 # Troubleshooting: 
