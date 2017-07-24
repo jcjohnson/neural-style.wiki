@@ -16,7 +16,7 @@
 
 * An interesting Neural-Style phenomenon is increasing or decreasing both content and style weight so that their ratio stays the same. Many of us know that doing that gives different results. Higher absolute weights results in higher loss which gives higher gradients which again result in larger changes per iteration (similar to a higher learning rate). [Source](https://github.com/jcjohnson/neural-style/pull/374#issuecomment-277923824)
 
-* Rotating either your style or content image, will change the output image that Neural-Style produces. 
+* Rotating, reflecting, and/or cropping either your style or content image, will change the output image that Neural-Style produces. 
 
 * Having the same style image multiple times like for example: `-style_image style1.png,style1.png,style2.png`, will also change the output image, as you are adjusting the style blend weights in a different way than how the `-style_blend_weights` command adjusts the blending weights.  
 
