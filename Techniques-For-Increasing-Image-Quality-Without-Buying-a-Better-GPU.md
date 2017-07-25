@@ -13,6 +13,10 @@ Windows (Use Chrome's translate feature on the site as the Waifu itself has an E
 
 Waifu2x was designed to increase the quality of anime images and to re-size images. Thus depending on the style, the re-sizing and/or noise reducing will work to varying degrees.
 
+Other implementations of Waifu2x exist, like waifu2x-caffe (Which only runs on Windows). Waifu2x-Caffe supports CUDA, and cuDNN, along with allowing you to choose from multiple different super resolution models. 
+
+Waifu2x-Caffe can be found here: https://github.com/lltcggie/waifu2x-caffe
+
 ---
 
 IrfanView
