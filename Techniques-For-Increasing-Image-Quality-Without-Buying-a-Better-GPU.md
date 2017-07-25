@@ -11,9 +11,9 @@ Site (Has upload size limit): http://waifu2x.udp.jp/
 
 Windows (Use Chrome's translate feature on the site as the Waifu itself has an English language setting): http://inatsuka.com/extra/koroshell/
 
-Waifu2x was designed to increase the quality of anime images and to re-size images. Thus depending on the style, the re-sizing and/or noise reducing will work to varying degrees.
+Waifu2x was designed to increase the quality of anime images and to re-size images. Thus depending on the style, the re-sizing and/or noise reducing will work to varying degrees. Waifu2x has been found to work surprisingly well on a variety of different styles.
 
-Other implementations of Waifu2x exist, like waifu2x-caffe (Which only runs on Windows). Waifu2x-Caffe supports CUDA, and cuDNN, along with allowing you to choose from multiple different super resolution models. 
+Other implementations of Waifu2x exist, like waifu2x-caffe (Which only runs on Windows). Waifu2x-Caffe supports CUDA, and cuDNN, along with allowing you to choose from multiple different super resolution models.
 
 Waifu2x-Caffe can be found here: https://github.com/lltcggie/waifu2x-caffe
 
