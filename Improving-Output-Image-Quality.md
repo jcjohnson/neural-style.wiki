@@ -27,6 +27,8 @@ There are multiple different ways to try and improve the quality of the final ou
 
 * The exact same parameters were used for each "run". Each "run" was composed of 7 multiscale/multires.sh steps starting at 640px and ending at 1920px. 
 
+* The example image is composed of 224x224 crops from the center of each output image. They were then resized so that the differences were more easily visible. The non-resized crop set can be found here: https://i.imgur.com/wcb8aCl.png 
+
 Direct link: https://i.imgur.com/oK16RYA.png
 
 
