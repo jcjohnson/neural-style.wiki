@@ -23,7 +23,9 @@ There are multiple different ways to try and improve the quality of the final ou
 
 ![](https://i.imgur.com/oK16RYA.png)
 
-Top left first run, top right second run, bottom left third run, and bottom right fourth run. 
+* Top left first run, top right second run, bottom left third run, and bottom right fourth run. 
+
+* The exact same parameters were used for each "run". Each "run" was composed of 7 multiscale/multires.sh steps starting at 640px and ending at 1920px. 
 
 Direct link: https://i.imgur.com/oK16RYA.png
 
