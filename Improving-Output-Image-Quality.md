@@ -1,0 +1,32 @@
+---
+
+The Style Images were collect from here: https://commons.wikimedia.org/wiki/Category:Gigapixel_images_from_the_Google_Art_Project
+
+
+Each image is around 200MB+ in size, so downloading them directly to the Neural-Style directory is advised: 
+
+`wget https://upload.wikimedia.org/wikipedia/commons/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg`
+
+`wget https://upload.wikimedia.org/wikipedia/commons/e/ed/Canaletto_-_Bucentaur%27s_return_to_the_pier_by_the_Palazzo_Ducale_-_Google_Art_Project.jpg`
+
+Due to the Russian characters in the name, the third style image used needs to be downloaded mannually without wget: [Александр Андреевич Иванов - Явление Христа народу (Явление Мессии) - Google Art Project.jpg](https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2_-_%D0%AF%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D1%83_(%D0%AF%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9C%D0%B5%D1%81%D1%81%D0%B8%D0%B8)_-_Google_Art_Project.jpg)
+
+---
+
+There are multiple different ways to try and improve the quality of the final output image. The most important is getting your parameters right, but you can improve the quality farther using the methods outline below: 
+
+
+1. Repeating your step(s) with the output image as your new content image: 
+
+`-content_image <output_image>` 
+
+
+![](https://i.imgur.com/oK16RYA.png)
+
+Top left first run, top right second run, bottom left third run, and bottom right fourth run. 
+
+Direct link: https://i.imgur.com/oK16RYA.png
+
+
+
+---
