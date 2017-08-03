@@ -18,6 +18,8 @@
 
 * Rotating, reflecting, and/or cropping either your style or content image, will change the output image that Neural-Style produces. 
 
+* If your style image has a lot of horizontal or vertical lines/shapes and you want the final output to match the orientation of the content image's geometry, then make 3 other copies of your style image which each copy being rotated an additional 90 degrees. Then use all 4 versions of the style image as your new style images. 
+
 * Having the same style image multiple times like for example: `-style_image style1.png,style1.png,style2.png`, will also change the output image, as you are adjusting the style blend weights in a different way than how the `-style_blend_weights` command adjusts the blending weights.  
 
 * VGG-16 models seem to generally produce "smoother" results, than VGG-19 which create more fine details.  
