@@ -24,6 +24,8 @@
 
 * VGG-16 models seem to generally produce "smoother" results, than VGG-19 which create more fine details.  
 
+* Depending on the style image(s) and content image, both `-optimizer adam` and `-optimizer lbfgs` can create almost the same result, or very different results. Using the ADAM optimizer is generally considered to be "worse" than the L-BFGS optimizer, but I have come across situations where ADAM created the better final output. 
+
 ---
 
 # Content And Style Image: 
