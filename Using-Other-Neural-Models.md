@@ -265,6 +265,27 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 ---
 
+**Rough_Faces** by **ProGamerGov**
+
+Based on the VGG16_SOD_finetune model architecture. Finetuned using a roughly sorted data set composed of male and female faces Same resource usage as VGG-16. Some more information on the creation of the model can be found [here](https://github.com/jcjohnson/neural-style/issues/292#issuecomment-300685209). Released in 2017.
+
+This model was created to improve the preservation of facial features with style transfer. Models that were saved every 1000 iterations during the training process are available for download, but I would suggest using models from 10000 and above for the best facial preservation effect.
+
+Model file: VGG16_SOD_finetune_rough_faces_iter_10000.caffemodel
+
+Proto file: vgg16_train_val.prototxt 
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG16_SOD_finetune_rough_faces_iter_10000.caffemodel -proto_file models/vgg16_train_val.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: https://drive.google.com/open?id=0BxzV7RTyx-ZAUE9SQ0lpX0tBcGM
+
+---
+
 **VGG19_cvgj** by **Computer Vision Group from the Friedrich-Schiller-Universität Jena**
 
 A VGG19 (or 16?) model trained with batch normalization and the standard ImageNet data set using 1000 categories. It has not been tested in Neural-Style yet, so information about resource usage and how it affects outputs, does not exist at the moment. 
