@@ -269,7 +269,7 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 Based on the VGG16_SOD_finetune model architecture. Finetuned using a roughly sorted data set composed of male and female faces. Same resource usage as VGG-16. Some more information on the creation of the model can be found [here](https://github.com/jcjohnson/neural-style/issues/292#issuecomment-300685209). Released in 2017.
 
-This model was created to improve the preservation of facial features with style transfer. Models that were saved every 1000 iterations during the training process are available for download, but I would suggest using models from 10000 and above for the best facial preservation effect.
+The Rough Faces model was created to improve the preservation of facial features with style transfer. Models that were saved every 1000 iterations during the training process are available for download, but I would suggest using models from 10000 and above for the best facial preservation effect.
 
 Model file: VGG16_SOD_finetune_rough_faces_iter_10000.caffemodel
 
