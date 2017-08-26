@@ -18,7 +18,7 @@
 
 * Rotating, reflecting, and/or cropping either your style or content image, will change the output image that Neural-Style produces. 
 
-* If your style image has a lot of horizontal or vertical lines/shapes and you want the final output to match the orientation of the content image's geometry, then make 3 other copies of your style image which each copy being rotated an additional 90 degrees. Then use all 4 versions of the style image as your new style images. Feel free to experiment with different numbers of style images, and rotation values.
+* If your style image has a lot of horizontal or vertical lines/shapes and you want the final output to match the orientation of the content image's geometry, then make 3 other copies of your style image which each copy being rotated an additional 90 degrees. Then use all 4 versions of the style image as your new style images. Feel free to experiment with different numbers of style images, and rotation values. [These 2 scripts automate the tedious process of creating rotated and/or reflected version of your style image(s)](https://gist.github.com/ProGamerGov/956f676d9960a271a45b96fd938c3bca).
 
 * Having the same style image multiple times like for example: `-style_image style1.png,style1.png,style2.png`, will also change the output image, as you are adjusting the style blend weights in a different way than how the `-style_blend_weights` command adjusts the blending weights.  
 
