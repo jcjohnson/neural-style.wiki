@@ -40,7 +40,7 @@
 
 # More Advanced Observations: 
 
-* Normally style transfer that has extremely bright or extremely dark colors, runs into issues. But using content and style images with similar shapes/content, can alleviate these issues. These [Histogram Matching Scripts](https://github.com/ProGamerGov/Neural-Tools) also try to modify the brightest and darkest colors, and thus can be used to help alleviate the issues with dark and light colors. Histogram Matching also seems to improve the spacial coherence of the final output in terms of coloration (i.e., instead of partially blended "color spots", the color locations will be placed in a way that better matches the styled content image).
+* Normally style transfer that has extremely bright or extremely dark colors, runs into issues (Possibly not with similar style and content image contents, like: a picture and a painting of people with the same zoom). But using content and style images with similar shapes/content, can alleviate these issues. These [Histogram Matching Scripts](https://github.com/ProGamerGov/Neural-Tools) also try to modify the brightest and darkest colors, and thus can be used to help alleviate the issues with dark and light colors. Histogram Matching also seems to improve the spacial coherence of the final output in terms of coloration (i.e., instead of partially blended "color spots", the color locations will be placed in a way that better matches the styled content image).
 
 * Style and content images seem to blend better when they share complimentary, or similar geometry and shapes (that are also similar sizes). Though this is more of a possible guideline, and it does not apply to every combination of content and style image(s). 
 
