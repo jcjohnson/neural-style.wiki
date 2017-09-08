@@ -48,6 +48,8 @@
 
 * Some art mediums seem to work really well as content images, though the exact mediums (realistic painting?) and the reason why, are still a mystery. 
 
+* Upwards of 1000 style images have been tested at once with no apparent memory issues, though it can take a while for Neural-Style to process large numbers of style images being used in the same command. 
+
 ---
 
 # Troubleshooting: 
