@@ -1,5 +1,13 @@
 ---
 
+[neural_style_rng_fix.lua](https://gist.github.com/ProGamerGov/c192461c86eb3911f043428acff602a1)
+
+* As per [this issue/pull request](https://github.com/jcjohnson/neural-style/pull/408), the NIN model has a Dropout layer that was added to improve training. This Dropout layer caused randomization that overrides the normal Neural-Style commands that control randomization, like `-seed` and `-init image`. This modified neural_style.lua removes the Dropout layer entirely so that it does not affect the style transfer process. 
+
+* While it was designed for the NIN model, it should be able to remove the Dropout layers from any other model that might have them.
+
+---
+
 [neural_style_l2_dd_fc_labels_t7_layer_weights_laplacian_time.lua](https://gist.github.com/ProGamerGov/88e087b8d83a7802ad92bc907301a76f)
 
 * This version of neural_style.lua has support for simultaneous DeepDream and style transfer, usable FC layers, independent layer weights, Torch model and architecture support (.t7 models), Photorealism enhancements from (from deep-photo-styletransfer), a L2 latent state regularizer, the ability to choose the padding type, classification support using a model's associated category.txt text file, and the ability to keep track of how the setup process and iterations take to be completed (timekeeping). 
