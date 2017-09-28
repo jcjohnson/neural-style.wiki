@@ -26,6 +26,8 @@
 
 * Depending on the style image(s) and content image, both `-optimizer adam` and `-optimizer lbfgs` can create almost the same result, or very different results. Using the ADAM optimizer is generally considered to be "worse" than the L-BFGS optimizer, but I have come across situations where ADAM created the better final output. 
 
+* Neural-Style supports image formats that are supported by the [Torch Image library](https://github.com/torch/image), which are `JPEG`, `PNG`, `PPM`, and `PGM`.
+
 ---
 
 # Content And Style Image: 
