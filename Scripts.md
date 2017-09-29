@@ -1,5 +1,13 @@
 ---
 
+[neural_style_dir.lua](https://gist.github.com/ProGamerGov/86c80c74f5e403748659e013447b2499)
+
+* This modified version of neural_style.lua adds support for using directories/folders instead of specific images for the `-style_image` parameter. 
+
+* The `-style_image` parameter will now automatically detect whether your specified value is a directory, or specific image(s), and then act accordingly. No additional parameters are needed. 
+
+---
+
 [neural_style_rng_fix.lua](https://gist.github.com/ProGamerGov/c192461c86eb3911f043428acff602a1)
 
 * As per [this issue/pull request](https://github.com/jcjohnson/neural-style/pull/408), the NIN model has a Dropout layer that was added to improve training. This Dropout layer caused randomization that overrides the normal Neural-Style commands that control randomization, like `-seed` and `-init image`. This modified neural_style.lua removes the Dropout layer entirely so that it does not affect the style transfer process. 
