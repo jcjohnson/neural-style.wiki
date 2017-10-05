@@ -31,6 +31,37 @@ There are multiple different ways to try and improve the quality of the final ou
 
 Direct link: https://i.imgur.com/oK16RYA.png
 
+---
+---
 
+# Waifu2x Comparisons
+
+---
+
+** Waifu2x Projects:**
+
+1. [nagadomi's waifu2x](https://github.com/nagadomi/waifu2x)
+
+* Supports Linux. 
+
+2. [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe)
+
+* Supports Windows. 
+
+3. [WL-Amigo's waifu2x-converter](https://github.com/WL-Amigo/waifu2x-converter-cpp/releases)
+
+* Supports Windows. 
+
+**Comparison Results:**
+
+![](https://i.imgur.com/T27zM9P.png)
+
+![](https://i.imgur.com/2SmOMMF.png)
+
+![](https://i.imgur.com/pNINrlB.png)
+
+![](https://i.imgur.com/iBbMgdz.png)
+
+![](https://i.imgur.com/GKdUiWv.png)
 
 ---
