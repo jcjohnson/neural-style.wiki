@@ -40,6 +40,8 @@
 
 **Notes:**
 
+* Each project's RGB model was used for each test. If an "Art" variant of the RGB model existed, then it was used. 
+
 * Keep in mind that there can be situations where you want more noise/artifacts, or less noise/artifacts.
 
 * The original/starting image size before Waifu2x was used, is `1664x1637`. The original image was UpScaled 2 times, to a resolution of `3328x3274`.
