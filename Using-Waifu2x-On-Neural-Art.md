@@ -42,5 +42,8 @@
 
 * Keep in mind that there can be situations where you want more noise/artifacts, or less noise/artifacts.
 
+* The original/starting image size before Waifu2x was used, is `1664x1637`. The original image was UpScaled 2 times, to a resolution of `3328x3274`.
+
+* The Waifu2x UpScaled images then had a `512x256` piece cropped from their centers, which was then resized to `1000x512` and the annotations were added. Imagemagick was used for this process.  
 
 ---
