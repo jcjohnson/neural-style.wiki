@@ -17,6 +17,9 @@ Other implementations of Waifu2x exist, like waifu2x-caffe (Which only runs on W
 
 Waifu2x-Caffe can be found here: https://github.com/lltcggie/waifu2x-caffe
 
+
+**Also see the [Using Waifu2x On Neural Art](https://github.com/jcjohnson/neural-style/wiki/Using-Waifu2x-On-Neural-Art) Wiki page for more details on how well each implementation performs on style transfer artwork.**
+
 ---
 
 IrfanView
