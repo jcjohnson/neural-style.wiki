@@ -52,6 +52,8 @@
 
 * Upwards of 1000 style images have been tested at once with no apparent memory issues, though it can take a while for Neural-Style to process large numbers of style images being used in the same command. 
 
+* The `-style_scale` parameter works by changing the size of your style image(s). By default, it transfer the style at a 1:1 scale onto the content image. If you use a value lower than one, then bigger objects (like people, structures, etc...) and geometry in your style image are made smaller as they are transferred to the content image. If you use a value larger than 1, then the opposite happens. 
+
 ---
 
 # Troubleshooting: 
