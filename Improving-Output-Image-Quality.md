@@ -33,7 +33,7 @@ Direct link: https://i.imgur.com/oK16RYA.png
 
 ---
 
-This method of enhancing the output quality also works with the `-init_image` parameter instead of the `-content_image` parameter, and can be exploited by stringing multiple multiscale/multires.sh scripts together. 
+This method of enhancing the output quality also works with the `-init_image` parameter instead of the `-content_image` parameter, and can be exploited by stringing multiple multiscale/multires.sh scripts together. It seems to work with almost any combination of style and content images, as long as the style image is decent in terms of quality/resolution. 
 
 In terms of image size, this method can be visualized like walking up a bunch of stairs and then fall off the top. After you fall down, you start walking up the identical set of stairs that are in front of you. In this analogy, the top of stairs is the maximum image size your hardware allows, the bottom of the stairs are your starting size, and the individual steps are different image sizes, with large image sizes being represented as higher up steps. 
 
