@@ -8,7 +8,7 @@
 
 1. [nagadomi's waifu2x](https://github.com/nagadomi/waifu2x)
 
-* Supports Linux. 
+* Supports Linux.
 
 2. [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe)
 
@@ -22,11 +22,15 @@
 
 ![](https://i.imgur.com/T27zM9P.png)
 
-[nagadomi's waifu2x](https://github.com/nagadomi/waifu2x) seems to produce the cleanest results with the least amount of noise/artifacts. 
+* [nagadomi's waifu2x](https://github.com/nagadomi/waifu2x) seems to produce the cleanest results with the least amount of noise/artifacts. 
+
+* The `upconv_7` art models perform better than the `vgg_7` art models, and as such the `upconv_7` art model was used for this example.
 
 ![](https://i.imgur.com/2SmOMMF.png)
 
 * The custom model was trained using [nagadomi's waifu2x](https://github.com/nagadomi/waifu2x). The model was trained on images created by Neural-Style, and many of the associated style images. 
+
+* This model was trained from scratch with the art variant of the `upconv_7` model. 
 
 ![](https://i.imgur.com/pNINrlB.png)
 
