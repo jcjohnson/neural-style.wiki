@@ -64,6 +64,8 @@
 
 * If you are using the G'MIC/GIMP method for mask image creation, than installing G'MIC on OSX/macOS may require some troubleshooting as per an issue reported by a user here: [issue #35](https://github.com/martinbenson/deep-photo-styletransfer/issues/35)
 
+* If you have more than one style image with it's associated mask using the same mask color, then you will have to repeat the color in the `-color_codes` parameter for it to work. Example: You have a black mask image for your content image, and 2 style images with white and black masks. Using `-color_codes black` will result in an error, but using `-color_codes black,black` will not.
+
 
 ---
 
