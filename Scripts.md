@@ -1,5 +1,11 @@
 ---
 
+[VaKonS' Modified Neural-Style](https://github.com/VaKonS/neural-style)
+
+* Unlike other tiling methods, this version of neural_style.lua implements tiling internally. 
+
+---
+
 [neural_style_dir.lua](https://gist.github.com/ProGamerGov/86c80c74f5e403748659e013447b2499)
 
 * This modified version of neural_style.lua adds support for using directories/folders instead of specific images for the `-style_image` parameter. 
