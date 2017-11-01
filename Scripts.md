@@ -1,5 +1,11 @@
 ---
 
+[neural-mean2.lua](https://gist.github.com/htoyryla/fdcab165b397b1b5c4986f4877454d3a)
+
+* More info can be found [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-339917999).
+
+---
+
 [VaKonS' Modified Neural-Style](https://github.com/VaKonS/neural-style)
 
 * Unlike other tiling methods, this version of neural_style.lua implements tiling internally. 
