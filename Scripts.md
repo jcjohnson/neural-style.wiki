@@ -10,6 +10,10 @@
 
 * Unlike other tiling methods, this version of neural_style.lua implements tiling internally. 
 
+* The `-save_iter` parameter doesn't work unless you use `-save_iter 1`. Using `-save_iter 1` saves the output after each row of tiles is completed. 
+
+* The `-image_size` parameter affects the tile size, and not the total final output size. Resize your content image to the desired output.
+
 ---
 
 [neural_style_dir.lua](https://gist.github.com/ProGamerGov/86c80c74f5e403748659e013447b2499)
