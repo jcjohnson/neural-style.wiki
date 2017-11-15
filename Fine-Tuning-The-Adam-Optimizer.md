@@ -1,4 +1,4 @@
-Neural-Style has two choices for optimizers, L-BFGS, and Adam. Of these two choices, Adam is more efficient, but seems to suffer in terms of quality as result. 
+Neural-Style has two choices for optimizers, L-BFGS, and Adam. Of these two choices, Adam is more efficient, but seems to suffer in terms of quality as result. However, it appears like some of these issues with Adam can be corrected by adjusting the parameters which the optimizer uses. 
 
 In the `optim` library that Neural-Style uses, [adam.lua](https://github.com/torch/optim/blob/master/adam.lua) contains all the usable parameters for the Adam optimizer:
 
