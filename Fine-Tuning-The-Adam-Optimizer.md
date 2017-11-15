@@ -1,0 +1,26 @@
+Neural-Style has two choices for optimizers, L-BFGS, and Adam. Of these two choices, Adam is more efficient, but seems to suffer in terms of quality as result. 
+
+In the `optim` library that Neural-Style uses, [adam.lua](https://github.com/torch/optim/blob/master/adam.lua) contains all the usable parameters for the Adam optimizer:
+
+```
+ARGS:
+- 'opfunc' : a function that takes a single input (X), the point
+             of a evaluation, and returns f(X) and df/dX
+- 'x'      : the initial point
+- 'config` : a table with configuration parameters for the optimizer
+- 'config.learningRate'      : learning rate
+- `config.learningRateDecay` : learning rate decay
+- 'config.beta1'             : first moment coefficient
+- 'config.beta2'             : second moment coefficient
+- 'config.epsilon'           : for numerical stability
+- 'config.weightDecay'       : weight decay
+- 'state'                    : a table describing the state of the optimizer; after each
+                              call the state is modified
+```
+
+Of these parameters, the `beta1` and `epsilon` seem to be the best for helping correct some of Adam's issues, like gray/grey spots. 
+
+See the comments starting from [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-342618091) for some experiments involving Adam's parameters, and their effects on style transfer outputs.  
+
+
+
