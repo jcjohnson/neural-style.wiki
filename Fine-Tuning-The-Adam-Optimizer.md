@@ -22,5 +22,6 @@ Of these parameters, the `beta1` and `epsilon` seem to be the best for helping c
 
 See the comments starting from [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-342618091) for some experiments involving Adam's parameters, and their effects on style transfer outputs.  
 
+This modified version of `neural_style.lua` was created to simplify experimentation with Adam's parameters: https://gist.github.com/ProGamerGov/bb8de56fae1be8d95c4c0009585e1470
 
 
