@@ -54,6 +54,8 @@
 
 * The `-style_scale` parameter works by changing the size of your style image(s). By default, it transfers the style at a 1:1 scale onto the content image. If you use a value lower than one, then bigger objects (like people, structures, etc...) and geometry in your style image are made smaller as they are transferred to the content image. If you use a value larger than 1, then the opposite happens. 
 
+* One of the ways to create larger images, is to use tiling. Tiling is separated into 2 groups, internal, and external. External scripts like [Neural-Tile](https://github.com/ProGamerGov/Neural-Tile/) require a bash/shell script and careful planning of the `-save_iter` and `-num_iterations` parameters. Internal scripts like [VaKonS' neural-style](https://github.com/VaKonS/neural-style), handle all the tiling internally, at the cost of control over the individual tiles. Though internal tiling solutions seem to produce no visible lines/regions between tiles, whereas external solutions do produce visible lines/regions separating tiles. 
+
 ---
 
 # Troubleshooting: 
