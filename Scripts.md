@@ -1,5 +1,13 @@
 ---
 
+[neural_style_adam.lua](https://gist.github.com/ProGamerGov/bb8de56fae1be8d95c4c0009585e1470)
+
+* This modified version of neural_style.lua, lets you manipulate the Adam optimizer's parameters via the command line inputs, just like other Neural-Style parameters. 
+
+* The new parameters which only are only used when `-optimizer adam` is specified are, `-epsilon`, `-beta1`, `-beta2`, `-weight_decay`, and `-learning_rate_decay`. The `-learning_rate` parameter has also been made to now affect the L-BFGS optimizer.
+
+---
+
 [neural-mean2.lua](https://gist.github.com/htoyryla/fdcab165b397b1b5c4986f4877454d3a)
 
 * More info can be found [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-339917999).
