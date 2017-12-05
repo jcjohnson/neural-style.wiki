@@ -20,7 +20,7 @@ ARGS:
 
 Of these parameters, the `beta1` and `epsilon` seem to be the best for helping correct some of Adam's issues, like gray/grey spots. 
 
-See the comments starting from [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-342618091) for some experiments involving Adam's parameters, and their effects on style transfer outputs.  
+See the comments starting from [here](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-342618091) or [the Reddit post here](https://www.reddit.com/r/deepdream/comments/7fy9gl/understanding_how_the_adam_optimizer_affects/) for some experiments involving Adam's parameters, and their effects on style transfer outputs.
 
 [This modified version of `neural_style.lua` was created to simplify experimentation with Adam's parameters](https://gist.github.com/ProGamerGov/bb8de56fae1be8d95c4c0009585e1470), but experimentation can also be done by manually modifying [lines 233-236](https://github.com/jcjohnson/neural-style/blob/master/neural_style.lua#L233-L236), in `neural_style.lua`.
 
