@@ -1,5 +1,12 @@
 ---
 
+[Universal Style Transfer via Feature Transforms](https://github.com/Yijunmaverick/UniversalStyleTransfer)
+
+* Similar to AdaIN and Style-swap.
+
+
+---
+
 [Neural-Style-Transfer-Papers](https://github.com/ycjing/Neural-Style-Transfer-Papers) 
 
 * Based on the Neural Style Transfer : A Review paper, here: https://arxiv.org/abs/1705.04058
