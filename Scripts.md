@@ -6,6 +6,8 @@
 
 * The new parameters which only are only used when `-optimizer adam` is specified are, `-epsilon`, `-beta1`, `-beta2`, `-weight_decay`, and `-learning_rate_decay`. The `-learning_rate` parameter has also been made to now affect the L-BFGS optimizer.
 
+* I discovered that using `-beta1 0.99`, and `-epsilon 1e-1` will correct almost all of Adam's flaws in regards to style transfer. - ProGamerGov
+
 ---
 
 [neural-mean2.lua](https://gist.github.com/htoyryla/fdcab165b397b1b5c4986f4877454d3a)
