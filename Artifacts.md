@@ -1,5 +1,11 @@
 ---
 
+**Artifacts Produced By Neural-Style:**
+
+This Wiki page is for describing the different kinds of artifacts that can be encountered when using Neural-Style (or potentially other style transfer projects), and solutions for dealing with these artifacts. Artifacts are generally not from style images.
+
+---
+
 
 **Artifact Name:** A descriptive name.
 
