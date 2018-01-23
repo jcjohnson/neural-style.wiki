@@ -81,6 +81,6 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 **Examples:**
 
-Averaged Output Combination: https://i.imgur.com/6ibgEve.png
+* Averaged Output Combination: https://i.imgur.com/6ibgEve.png
 
 ---
