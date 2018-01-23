@@ -59,3 +59,12 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 ---
 
+**Artifact Name:** Convolutional Square Artifacts 
+
+**Description:** A grid pattern of rectangular/square artifacts that cover the entire image. They are generally not visible without averaging a large amount of output images which used the same `-image_size` and `-content_image` values. Though they do appear to be extremely visible when using some real photographs as style images. 
+
+**Cause:** These artifacts are caused by how convolutional neural networks see images. Basically images are broken down into small pieces for the network to process, and these pieces are visualized as rectangular/square artifacts on the output image. This GIF shows a visualization of how this works: https://i.stack.imgur.com/f2RiP.gif
+
+**Solution:** Using a Multiscale Resolution script can help obscure these artifacts in some cases, but in other cases, I have yet to find a working solution.  
+
+---
