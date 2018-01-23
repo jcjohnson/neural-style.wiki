@@ -28,6 +28,8 @@
 
 * Neural-Style supports image formats that are supported by the [Torch Image library](https://github.com/torch/image), which are `JPEG`, `PNG`, `PPM`, and `PGM`.
 
+* The order in which the style images are listed with the `-style_image` parameter, does have an affect on the output image. 
+
 ---
 
 # Content And Style Image: 
