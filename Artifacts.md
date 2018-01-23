@@ -27,6 +27,10 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 **Solution:** Using the information from [here](https://github.com/jcjohnson/neural-style/wiki/Fine-Tuning-The-Adam-Optimizer), setting the `beta1` parameter to `0.99` and the `epsilon` parameter to `1e-1`.
 
+**Examples:** 
+
+* [A bunch of different gray spots/haze examples cropped from larger output images.](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-341862010)
+
 ---
 
 **Artifact Name:** Gray Rectangles
