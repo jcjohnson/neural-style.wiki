@@ -27,7 +27,7 @@
 
 **Description:** Gray rectangles form horizontally, or vertically, and sometimes with only one hard edge. They can be really short, or long. 
 
-**Cause:** Currently, I suspect that the FCN-32s PASCAL model's training causes these issues, and not any of Neural-Style's parameters.   
+**Cause:** Currently, I suspect that the FCN-32s PASCAL model's training causes these issues, and not any of Neural-Style's parameters.
 
 **Solution:** Edit the output image in a third party image editor, or try to configure Neural-Style's parameters in a way that mitigates the gray rectangles. 
 
@@ -35,7 +35,7 @@
 
 **Artifact Name:** Geometric Grid Patterns 
 
-**Description:** These can be identified as dots in a grid like pattern across the output image, or as geometric lines resembling the lower layers of some DeepDream models. 
+**Description:** These can be identified as dots in a grid like pattern across the output image, or as geometric lines resembling the lower layers of some DeepDream models. These artifacts appear especially easy to see on NIN (Network In Network) models, and the ResNet models that I have tested. 
 
 **Cause:** The model architecture and/or size, in addition to training, are the likely causes.  
 
@@ -52,3 +52,4 @@
 **Solution:** Using a Multiscale Resolution script can help render these artifacts almost invisible at larger image sizes.
 
 ---
+
