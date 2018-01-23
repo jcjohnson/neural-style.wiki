@@ -83,4 +83,6 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 * Averaged Output Combination: https://i.imgur.com/6ibgEve.png
 
+* Artifacts Associated With A Specific Style Image: https://i.imgur.com/H0pbfNS.png, https://i.imgur.com/ucU6k58.png
+
 ---
