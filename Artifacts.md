@@ -65,6 +65,10 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 **Solution:** Using a Multiscale Resolution script can help render these artifacts almost invisible at larger image sizes.
 
+**Examples:**
+
+* [Cropped Pieces From Small Image Size Outputs](https://imgur.com/a/DqUsh)
+
 ---
 
 **Artifact Name:** Convolutional Square Artifacts 
