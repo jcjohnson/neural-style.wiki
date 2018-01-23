@@ -43,7 +43,7 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 **Examples:**
 
-[A bunch of gray rectangle artifacts cropped from different output images.](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-359624735)
+* [A bunch of gray rectangle artifacts cropped from different output images.](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-359624735)
 
 ---
 
