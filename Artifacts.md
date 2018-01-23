@@ -41,6 +41,10 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 
 **Solution:** Edit the output image in a third party image editor, or try to configure Neural-Style's parameters in a way that mitigates the gray rectangles. 
 
+**Examples:**
+
+[A bunch of gray rectangle artifacts cropped from different output images.](https://github.com/jcjohnson/neural-style/issues/428#issuecomment-359624735)
+
 ---
 
 **Artifact Name:** Geometric Grid Patterns 
@@ -70,5 +74,9 @@ This Wiki page is for describing the different kinds of artifacts that can be en
 **Cause:** These artifacts are caused by how convolutional neural networks see images. Basically images are broken down into small pieces for the network to process, and these pieces are visualized as rectangular/square artifacts on the output image. This GIF shows a visualization of how this works: https://i.stack.imgur.com/f2RiP.gif
 
 **Solution:** Using a Multiscale Resolution script can help obscure these artifacts in some cases, but in other cases, I have yet to find a working solution.  
+
+**Examples:**
+
+Averaged Output Combination: https://i.imgur.com/6ibgEve.png
 
 ---
