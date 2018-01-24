@@ -30,6 +30,8 @@
 
 * The order in which the style images are listed with the `-style_image` parameter, does have an affect on the output image. 
 
+* The chosen `-num_iterations` value also affects output images. For example using `-num_iterations 1500` and `-save_iter 500`, will result in a different output at iteration 500, than using `-num_iterations 5500` and `-save_iter 500`. 
+
 ---
 
 # Content And Style Image: 
