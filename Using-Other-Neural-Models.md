@@ -267,7 +267,7 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 **SOD Finetune "Low Noise"** by **ProGamerGov**
 
-A specially fine-tuned version of the SOD Finetune model. It was fine-tuned on a custom dataset. A comparison of the Neural-Style outputs produced by the SOD Finetune "Low Noise" model, and the VGG-16 Places365 Hybrid "Plaster Version", can be found here: https://i.imgur.com/0mn3gWI.png  
+A specially fine-tuned version of the SOD Finetune model. It was fine-tuned on a custom dataset. This model may not be significantly different from the original SOD Finetune model. A comparison of the Neural-Style outputs produced by the SOD Finetune "Low Noise" model, and the VGG-16 Places365 Hybrid "Plaster Version", can be found here: https://i.imgur.com/0mn3gWI.png  
 
 Model file: VGG16_SOD_finetune_low_noise.caffemodel 
 
@@ -324,24 +324,6 @@ Source: https://drive.google.com/open?id=0BxzV7RTyx-ZAUE9SQ0lpX0tBcGM
 
 ---
 
-**VGG19_cvgj** by **Computer Vision Group from the Friedrich-Schiller-Universität Jena**
-
-A VGG19 (or 16?) model trained with batch normalization and the standard ImageNet data set using 1000 categories. It has not been tested in Neural-Style yet, so information about resource usage and how it affects outputs, does not exist at the moment. 
-
-
-Model file: vgg19_cvgj_iter_300000.caffemodel
-
-Proto file: deploy.prototxt
-
-Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
-
-Basic command:    
-
-    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19_cvgj_iter_300000.caffemodel -proto_file models/deploy.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
-
-Source: [Model File](https://upload.uni-jena.de/data/58492f22e522a0.52501987/vgg19_cvgj_iter_300000.caffemodel) [Prototxt File](https://github.com/cvjena/cnn-models/tree/master/VGG19_cvgj) [Github Page](https://github.com/cvjena/cnn-models)
-
----
 
 Download all of the models listed from NIN to DeepLab V1 by pasting this into the terminal: 
 
