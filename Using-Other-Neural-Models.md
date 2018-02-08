@@ -286,7 +286,7 @@ Source:
 
 **VGG-16 Places365 Hybrid "Plaster Version"** by **ProGamerGov**
 
-A specially fine-tuned version of the MIT VGG16-hybrid1365 model. It was fine-tuned on a custom dataset.  
+A specially fine-tuned version of the MIT VGG16-hybrid1365 model. It was fine-tuned on a custom dataset. A comparison of the Neural-Style outputs produced by the SOD Finetune "Low Noise" model, and the VGG-16 Places365 Hybrid "Plaster Version", can be found here: https://i.imgur.com/0mn3gWI.png     
 
 Model file: VGG-ImageNetPlaces365-hybrid_plaster.caffemodel 
 
