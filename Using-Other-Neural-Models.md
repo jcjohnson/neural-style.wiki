@@ -267,7 +267,7 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 **SOD Finetune "Low Noise"** by **ProGamerGov**
 
-A specially fine-tuned version of the SOD Finetune model. It was fine-tuned on a custom dataset.  
+A specially fine-tuned version of the SOD Finetune model. It was fine-tuned on a custom dataset. A comparison of the Neural-Style outputs produced by the SOD Finetune "Low Noise" model, and the VGG-16 Places365 Hybrid "Plaster Version", can be found here: https://i.imgur.com/0mn3gWI.png  
 
 Model file: VGG16_SOD_finetune_low_noise.caffemodel 
 
