@@ -265,6 +265,44 @@ Download Version 2 of this model [here](http://liangchiehchen.com/projects/DeepL
 
 ---
 
+**SOD Finetune "Low Noise"** by **ProGamerGov**
+
+A specially fine-tuned version of the SOD Finetune model. It was fine-tuned on a custom dataset.  
+
+Model file: VGG16_SOD_finetune_low_noise.caffemodel 
+
+Proto file: vgg16_low_noise.prototxt
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG16_SOD_finetune_low_noise.caffemodel -proto_file models/vgg16_low_noise.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: 
+
+---
+
+**VGG-16 Places365 Hybrid "Plaster Version"** by **ProGamerGov**
+
+A specially fine-tuned version of the MIT VGG16-hybrid1365 model. It was fine-tuned on a custom dataset.  
+
+Model file: VGG-ImageNetPlaces365-hybrid_plaster.caffemodel 
+
+Proto file: vgg16_plaster_train_val.prototxt
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG-ImageNetPlaces365-hybrid_plaster.caffemodel -proto_file models/vgg16_plaster_train_val.prototxt -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: 
+
+---
+
 **Rough_Faces** by **ProGamerGov**
 
 Based on the VGG16_SOD_finetune model architecture. Finetuned using a roughly sorted data set composed of male and female faces. Same resource usage as VGG-16. Some more information on the creation of the model can be found [here](https://github.com/jcjohnson/neural-style/issues/292#issuecomment-300685209). Released in 2017.
