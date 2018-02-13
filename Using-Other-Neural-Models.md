@@ -143,6 +143,12 @@ Model Files are from this github page:
 
 https://github.com/rezoo/illustration2vec
 
+The links for the prototxt file seem to be broken, so here's a mirror I made: https://gist.github.com/ProGamerGov/9d2bee7110159611519e7fecbd31c1ae
+
+The caffemodel can be donwloaded via: 
+
+`wget https://github.com/rezoo/illustration2vec/releases/download/v2.0.0/illust2vec_ver200.caffemodel`
+
 ---
 
 **VGG-ILSVRC-16** also known as **VGG-16** by **VGG team**
