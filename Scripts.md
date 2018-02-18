@@ -1,5 +1,14 @@
 ---
 
+[neural-equalchannels.lua](https://gist.github.com/htoyryla/072e1f0475eebc9a4dfc0c011498da9c)
+
+---
+
+[neural_bestchannels.lua](https://gist.github.com/htoyryla/b7940d31d329ee6ffb67b3185f414b8e)
+
+
+---
+
 [neural_style_adam.lua](https://gist.github.com/ProGamerGov/bb8de56fae1be8d95c4c0009585e1470)
 
 * This modified version of neural_style.lua, lets you manipulate the Adam optimizer's parameters via the command line inputs, just like other Neural-Style parameters. 
