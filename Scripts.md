@@ -2,10 +2,17 @@
 
 [neural-equalchannels.lua](https://gist.github.com/htoyryla/072e1f0475eebc9a4dfc0c011498da9c)
 
+* This modified version of neural_style.lua attempts to equalize the activation strengths of all the filters/neurons/channels used for the style layers.
+
 ---
 
 [neural_bestchannels.lua](https://gist.github.com/htoyryla/b7940d31d329ee6ffb67b3185f414b8e)
 
+* This modified version of neural_style.lua attempts to increase the activation strengths of the top filters/neurons/channels used for the style layers.
+
+* The `-nc` parameter lets you choose how many of the top strongest activation channels you wish to increase the strength of. 
+
+* You can modify lines [527-541](https://gist.github.com/htoyryla/b7940d31d329ee6ffb67b3185f414b8e#file-neural_bestchannels-lua-L527-L541) to match the code in this [comment](https://github.com/htoyryla/convis/issues/2#issuecomment-365846041) in order to reverse the "strengthening" and instead suppress the top strongest channels. 
 
 ---
 
