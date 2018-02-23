@@ -44,6 +44,8 @@
 
 * Neural-Style does not understand what "image quality" is. This means that [using a low quality or low resolution style image will result in a blurry output image](https://github.com/jcjohnson/neural-style/wiki/Content-Image-and-Style-Image-Preparation).
 
+* [Various tools](https://github.com/jcjohnson/neural-style/wiki/Scripts) exist that can let you see the image as Neural-Style sees it. 
+
 ---
 
 # More Advanced Observations: 
