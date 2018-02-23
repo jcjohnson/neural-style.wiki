@@ -27,3 +27,12 @@ See the comments starting from [here](https://github.com/jcjohnson/neural-style/
 
 
 
+The optimal parameters for Adam appear to be: 
+
+```
+    optim_state = {
+      learningRate = params.learning_rate,
+      beta1 = 0.99,
+      epsilon = 1e-1,
+    }
+```
