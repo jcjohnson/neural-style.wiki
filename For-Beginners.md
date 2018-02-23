@@ -32,7 +32,7 @@
 
 * The chosen `-num_iterations` value also affects output images. For example using `-num_iterations 1500` and `-save_iter 500`, will result in a different output at iteration 500, than using `-num_iterations 5500` and `-save_iter 500` at iteration 500. 
 
-* The `-cudnn_autotune` parameter can speed up the style transfer process, at the cost of increasing the amount of GPU memory that is required/used. As a result, omitting the `-cudnn_autotune` parameter will result in the ability to utilize more GPU memory elsewhere with parameters like `-image_size` and `-style_scale`. 
+* The `-cudnn_autotune` parameter can speed up the style transfer process, at the cost of increasing the amount of GPU memory that is required/used. As a result, omitting the `-cudnn_autotune` parameter will result in the ability to utilize more GPU memory elsewhere with larger values for parameters like `-image_size` and `-style_scale`. 
 
 ---
 
