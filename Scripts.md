@@ -24,6 +24,18 @@
 
 ---
 
+[convis.lua](https://gist.github.com/ProGamerGov/8f0560d8aea77c8c39c4d694b711e123)
+
+* This modified version of the original [convis.lua](https://github.com/htoyryla/convis), creates a single output image showing a heat map of all the activations from a specified layer. 
+
+* Basically it lets you see how the model sees the image.
+
+* Examples can be found [here](https://github.com/htoyryla/convis/issues/2#issuecomment-364750522).
+
+* Averaging all or some of the layer output images together for a model, can let you see a more complete view of how the model sees an image. 
+
+---
+
 [neural_style_adam.lua](https://gist.github.com/ProGamerGov/bb8de56fae1be8d95c4c0009585e1470)
 
 * This modified version of neural_style.lua, lets you manipulate the Adam optimizer's parameters via the command line inputs, just like other Neural-Style parameters. 
