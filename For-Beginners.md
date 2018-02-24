@@ -34,6 +34,8 @@
 
 * The `-cudnn_autotune` parameter can speed up the style transfer process, at the cost of increasing the amount of GPU memory that is required/used. As a result, omitting the `-cudnn_autotune` parameter will result in the ability to utilize more GPU memory elsewhere with larger values for parameters like `-image_size` and `-style_scale`. 
 
+* When using multiscale resolution, a `-tv_weigh`t of `0` seems to result in a better result. [Source](https://www.reddit.com/r/deepdream/comments/5jr0v1/this_is_what_happens_when_you_continuously/dbirid3/)
+
 ---
 
 # Content And Style Image: 
