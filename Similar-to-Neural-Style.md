@@ -1,5 +1,10 @@
 ---
 
+[FastPhotoStyle](https://github.com/NVIDIA/FastPhotoStyle)
+
+* A continuation of deep-photo-styletransfer's photorealistic style transfer. 
+---
+
 [Universal Style Transfer via Feature Transforms](https://github.com/Yijunmaverick/UniversalStyleTransfer)
 
 * Similar to AdaIN and Style-swap.
