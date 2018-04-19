@@ -1,5 +1,10 @@
 ---
 
+[neural_style_dir_rng_fix.lua](https://gist.github.com/ProGamerGov/f650a80c39fc2d3d5139be9ff1fbf0d9)
+
+* Combines `neural_style_dir.lua` with `neural_style_rng_fix.lua`.
+---
+
 [neural-equalchannels.lua](https://gist.github.com/htoyryla/072e1f0475eebc9a4dfc0c011498da9c)
 
 * This modified version of neural_style.lua attempts to equalize the activation strengths of all the filters/neurons/channels used for the style layers.
