@@ -1,5 +1,10 @@
 ---
 
+[neural_style_dir_rng_fix_fc.lua](https://gist.github.com/ProGamerGov/9b3d0599cc55509075d217b96513f716)
+
+* Combines `neural_style_dir.lua` with `neural_style_rng_fix.lua`, and makes FC layers usable.
+---
+
 [neural_style_dir_rng_fix.lua](https://gist.github.com/ProGamerGov/f650a80c39fc2d3d5139be9ff1fbf0d9)
 
 * Combines `neural_style_dir.lua` with `neural_style_rng_fix.lua`.
