@@ -1,5 +1,13 @@
 ---
 
+[Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom)
+
+* The successor to the original Neural-Zoom. 
+
+* Neural-Zoom let's you create an "infinite zoom" effect with Neural-Style, and other style transfer projects. 
+
+---
+
 [neural_style_dir_rng_fix_fc.lua](https://gist.github.com/ProGamerGov/9b3d0599cc55509075d217b96513f716)
 
 * Combines `neural_style_dir.lua` with `neural_style_rng_fix.lua`, and makes FC layers usable.
@@ -223,7 +231,7 @@
 
 ---
 
-[Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom) 
+[Neural-Zoom-Legacy](https://github.com/ProGamerGov/Neural-Zoom-Legacy) 
 
 * For creating endless zooming gifs/videos with Neural-Style, like those seen in Deepdream projects.
 
