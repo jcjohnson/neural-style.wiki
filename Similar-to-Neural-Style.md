@@ -1,5 +1,20 @@
 ---
 
+[pytorch-convis](https://github.com/ProGamerGov/pytorch-convis)
+
+* A PyTorch implementation of [htoyryla](https://github.com/htoyryla)'s [convis](https://github.com/htoyryla/convis) project, which let's you view input images in the same way that the model views them. 
+
+---
+
+[Deep Painterly Harmonization](https://github.com/luanfujun/deep-painterly-harmonization)
+
+* Based on the "Deep Painterly Harmonization" research paper: https://arxiv.org/abs/1804.03189
+
+* Let's you seamlessly "blend" objects into existing artwork.
+
+
+---
+
 [FastPhotoStyle](https://github.com/NVIDIA/FastPhotoStyle)
 
 * A continuation of deep-photo-styletransfer's photorealistic style transfer. 
