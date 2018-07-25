@@ -2,7 +2,7 @@
 
 [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
 
-* A PyTorch implementation of Neural-Style, that faster and more memory efficient than the original. 
+* A PyTorch implementation of Neural-Style, that's faster and more memory efficient than the original. 
 
 * The same Caffemodels are used along with a similar code setup, resulting in almost identical output quality to that of Neural-Style. 
 
