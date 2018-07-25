@@ -1,5 +1,13 @@
 ---
 
+[neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
+
+* A PyTorch implementation of Neural-Style, that faster and more memory efficient than the original. 
+
+* The same Caffemodels are used along with a similar code setup, resulting in almost identical output quality to that of Neural-Style. 
+
+---
+
 [pytorch-convis](https://github.com/ProGamerGov/pytorch-convis)
 
 * A PyTorch implementation of [htoyryla](https://github.com/htoyryla)'s [convis](https://github.com/htoyryla/convis) project, which let's you view input images in the same way that the model views them. 
