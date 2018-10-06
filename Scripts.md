@@ -1,5 +1,11 @@
 ---
 
+[Multiscale-Resolution-Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts)
+
+* A set of multires scripts which can easily be used for Neural-Style and any other style transfer similar project.
+
+---
+
 [Neural-Zoom](https://github.com/ProGamerGov/Neural-Zoom)
 
 * The successor to the original Neural-Zoom. 
