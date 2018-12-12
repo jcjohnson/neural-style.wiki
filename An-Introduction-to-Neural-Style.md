@@ -1,15 +1,15 @@
-#Neural Style Wiki Introduction
+# Neural Style Wiki Introduction
 
 Welcome to the Neural style wiki, on this page there will be some information about how to install, resources and quick tips.
 
 ---
 
-##Installation
+## Installation
 
 On the main github page there are several links to where everything can be downloaded, please follow all instruction for each dependency carefully. Here's a small checklist of the absolute basics per backend-type.
 You first of all need to download and unzip this git to a folder of your choice.
 
-###Prerequisites
+### Prerequisites
 **NVIDIA/CUDA users**
 
 -A Linux distribution
@@ -64,7 +64,7 @@ and voila, everything is ready to go.
 
 ---
 
-##Basic usage
+## Basic usage
 
 After you installed everything, cd into the neural-style-master folder
 
@@ -86,7 +86,7 @@ For more advanced options check [Usage and results](https://github.com/jcjohnson
 
 ---
 
-##A few cautions
+## A few cautions
 
 Neural Style uses a lot of resources. All of your GPU or CPU depending which you use.
 
@@ -96,7 +96,7 @@ CPU is way slower than GPU, most people who use CPU based rendering have CPUs th
 
 ---
 
-##Quick FAQ
+## Quick FAQ
 
 **Q** Windows support when?
 
