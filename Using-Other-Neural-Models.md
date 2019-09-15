@@ -116,7 +116,11 @@ Basic command:
 
     th neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/nin_imagenet_conv.caffemodel -proto_file models/train_val.prototxt -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
 
-Source: [Google Drive](https://drive.google.com/folderview?id=0B0IedYUunOQINEFtUi1QNWVhVVU&usp=drive_web)
+Source: ~~[Google Drive](https://drive.google.com/folderview?id=0B0IedYUunOQINEFtUi1QNWVhVVU&usp=drive_web)~~
+
+https://www.dropbox.com/s/cphemjekve3d80n/nin_imagenet.caffemodel
+
+https://www.dropbox.com/s/faj8t135bh1i45t/train_val.prototxt
 
 
 ---
