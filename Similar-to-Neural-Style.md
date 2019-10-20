@@ -6,6 +6,8 @@
 
 * The same Caffemodels are used along with a similar code setup, resulting in almost identical output quality to that of Neural-Style. 
 
+* neural-style-pt runs on Windows, Linux, and macOS, as per the [installation guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md).
+
 ---
 
 [pytorch-convis](https://github.com/ProGamerGov/pytorch-convis)
