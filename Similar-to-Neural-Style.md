@@ -4,7 +4,7 @@
 
 * A PyTorch implementation of Neural-Style, that's faster and more memory efficient than the original.
 
-* The same Caffemodels are used along with a similar code setup, resulting in almost identical output quality to that of Neural-Style. Additional Caffemodels and other information can be found at the neural-style-pt [Wiki here](https://github.com/ProGamerGov/neural-style-pt/wiki).
+* The same Caffemodels are used along with a similar code setup, resulting in almost identical output quality to that of Neural-Style. Additional Caffemodels and other information can be found at the neural-style-pt Wiki [here](https://github.com/ProGamerGov/neural-style-pt/wiki).
 
 * neural-style-pt runs on Windows, Linux, and macOS, as per the [installation guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md).
 
