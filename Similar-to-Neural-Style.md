@@ -10,6 +10,15 @@
 
 ---
 
+
+[neural-dream](https://github.com/ProGamerGov/neural-dream)
+
+* A PyTorch implementation of the DeepDream algorithm, based on neural-style-pt. 
+
+* neural-dream runs on Windows, Linux, and macOS, as per the [installation guide](https://github.com/ProGamerGov/neural-dream/blob/master/INSTALL.md).
+
+---
+
 [pytorch-convis](https://github.com/ProGamerGov/pytorch-convis)
 
 * A PyTorch implementation of [htoyryla](https://github.com/htoyryla)'s [convis](https://github.com/htoyryla/convis) project, which let's you view input images in the same way that the model views them. 
