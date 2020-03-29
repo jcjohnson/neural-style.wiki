@@ -17,6 +17,8 @@
 
 * neural-dream runs on Windows, Linux, and macOS, as per the [installation guide](https://github.com/ProGamerGov/neural-dream/blob/master/INSTALL.md).
 
+* Includes almost all major DeepDream features and seamless tiling.
+
 ---
 
 [pytorch-convis](https://github.com/ProGamerGov/pytorch-convis)
