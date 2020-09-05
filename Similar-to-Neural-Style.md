@@ -1,5 +1,13 @@
 ---
 
+[dream-creator](https://github.com/ProGamerGov/dream-creator)
+
+* A PyTorch implementation of DeepDream that allows users to quickly and easily train their own custom DeepDream models using custom image datasets.
+
+* dream-creator runs on Windows, Linux, and macOS, as per the [installation guide](https://github.com/ProGamerGov/dream-creator/blob/master/INSTALL.md).
+
+---
+
 [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
 
 * A PyTorch implementation of Neural-Style, that's faster and more memory efficient than the original.
